@@ -8,9 +8,9 @@ This repository maintains the ClimOO Ontology suite. ClimOO suite is a domain re
 The ClimOO Ontology suite is composed of four nested modules, namely:
 
 - [Plastics ontology (PlasticO)](https://w3id.org/climoo/climoo-plastico) extends [Sustainability Core Ontology (SCO)](https://github.com/gioUbbiali/Sustainability-Core-Ontology) and [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology/BFO-2020) to represent polymer molecules, plastic materials, pieces of plastic and plastic objects, along with corresponding life cycles and pollution processes. Emphasis is also dedicated to relevant assessment devices and related data, especially with regard to sustainability.
-- ClimOO-SDC2 forks and updates the [Sustainable Development and Climate Ontology (SDC Onto)](https://github.com/hbabaie1/Sustainable-Development-and-Climate-SDC-ontology), providing a model for climate and climate change (main focus on environmental features and related interconnections). ClimOO-SDC2 extends [Sustainability Core Ontology (SCO)](https://github.com/gioUbbiali/Sustainability-Core-Ontology) and [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology/BFO-2020).
-- Plastics Interconnecting with Climate Change Ontology (PICCO) extends PlasticO and ClimOO-SDC2 representations to interrelations between (micro-)plastic pollution and climate change.
-- PICCOmela applies PICCO representation to agriculture systems, especially apple production.
+- [ClimOO-SDC2](https://w3id.org/climoo/climoo-sdc2) forks and updates the [Sustainable Development and Climate Ontology (SDC Onto)](https://github.com/hbabaie1/Sustainable-Development-and-Climate-SDC-ontology), providing a model for climate and climate change (main focus on environmental features and related interconnections). ClimOO-SDC2 extends [Sustainability Core Ontology (SCO)](https://github.com/gioUbbiali/Sustainability-Core-Ontology) and [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology/BFO-2020).
+- [Plastics Interconnecting with Climate Change Ontology (PICCO)](https://w3id.org/climoo/climoo-picco) extends PlasticO and ClimOO-SDC2 representations to interrelations between (micro-)plastic pollution and climate change.
+- [PICCOmela](https://w3id.org/climoo/climoo-piccomela) applies PICCO representation to agriculture systems, especially apple production.
 
 
 The ClimOO ontology suite has been developed as part of the "Climate, Plastics and Sustainability: Ontology and Operationalisation (ClimOO)" project. See the [ClimOO project website](https://www.pthsta.it/en/research/climate-plastics-and-sustainability).
@@ -27,12 +27,12 @@ ClimOO materials can be found here:
 - [ClimOO-SDC2](https://w3id.org/climoo/climoo-sdc2).
 - [PICCO](https://w3id.org/climoo/climoo-picco).
 - [PICCOmela](https://w3id.org/climoo/climoo-piccomela).
-- ClimOO diagrams.
-- ClimOO narrative.
-- Competency Questions (CQs) and SPARQL queries.
-- Stakeholder engagement documentation.
+- [ClimOO diagrams](https://github.com/ClimOO/ClimOO-Ontology/tree/main/ClimOO%20material/ClimOO%20diagrams).
+- [ClimOO narrative](https://github.com/ClimOO/ClimOO-Ontology/tree/main/ClimOO%20material/ClimOO%20narrative).
+- [ClimOO Competency Questions (CQs) and SPARQL queries](https://github.com/ClimOO/ClimOO-Ontology/tree/main/ClimOO%20material/competency%20questions).
+- [Stakeholder engagement documentation](https://github.com/ClimOO/ClimOO-Ontology/tree/main/ClimOO%20material/stakehoder%20engagement).
 
-The most recent version of ClimOO Ontology suite modules can be always found here:
+The most recent version of ClimOO Ontology suite modules, in TTL, can be always found here:
 - PlasticO: [https://w3id.org/climoo/climoo-plastico](https://w3id.org/climoo/climoo-plastico).
 - ClimOO-SDC2: [https://w3id.org/climoo/climoo-sdc2](https://w3id.org/climoo/climoo-sdc2).
 - PICCO: [https://w3id.org/climoo/climoo-picco](https://w3id.org/climoo/climoo-picco).
