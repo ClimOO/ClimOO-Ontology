@@ -23,16 +23,20 @@ Currently, this repository hosts the initial working progress version of the Cli
 ClimOO materials can be found here:
 
 - [ClimOO materials-total](https://github.com/ClimOO/ClimOO-Ontology/tree/main/ClimOO%20material).
-- [PlasticO module](https://w3id.org/climoo/climoo-plastico).
-- ClimOO-SDC2.
-- PICCO.
-- PICCOmela.
+- [PlasticO](https://w3id.org/climoo/climoo-plastico).
+- [ClimOO-SDC2](https://w3id.org/climoo/climoo-sdc2).
+- [PICCO](https://w3id.org/climoo/climoo-picco).
+- [PICCOmela](https://w3id.org/climoo/climoo-piccomela).
+- ClimOO diagrams.
+- ClimOO narrative.
+- Competency Questions (CQs) and SPARQL queries.
+- Stakeholder engagement documentation.
 
 The most recent version of ClimOO Ontology suite modules can be always found here:
 - PlasticO: [https://w3id.org/climoo/climoo-plastico](https://w3id.org/climoo/climoo-plastico).
 - ClimOO-SDC2: [https://w3id.org/climoo/climoo-sdc2](https://w3id.org/climoo/climoo-sdc2).
-- PICCO.
-- PICCOmela.
+- PICCO: [https://w3id.org/climoo/climoo-picco](https://w3id.org/climoo/climoo-picco).
+- PICCOmela: [https://w3id.org/climoo/climoo-piccomela](https://w3id.org/climoo/climoo-piccomela).
 
 
 ##  ClimOO contributors 
