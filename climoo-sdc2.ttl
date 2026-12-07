@@ -138,6 +138,16 @@ Reference: Hastings J, De Matos P, Dekker A, Ennis M, Harsha B, Kale N, et al. T
  ] .
 
 
+###  http://purl.obolibrary.org/obo/CHEBI_25555
+<http://purl.obolibrary.org/obo/CHEBI_25555> rdfs:comment """ClimOO Ontology comment:
+ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the macronutrient role class. ChEBI assumes that all carbon, oxygen, and nitrogen atoms are macronutrients. However, this is acceptable only if endorsing an organism perspective. An atom per se may be a macronutrient, but not necessarily. Consider, for instance, a carbon atom trapped forever in a deep soil carbon stock. We currently included ChEBI atom classes as not necessarily conflicting with ClimOO purposes and to avoid duplication. However, we envision discussions with ChEBI curators, and revisions of the model may follow."""@en .
+
+
+###  http://purl.obolibrary.org/obo/CHEBI_25805
+<http://purl.obolibrary.org/obo/CHEBI_25805> rdfs:comment """ClimOO Ontology comment:
+ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the macronutrient role class. ChEBI assumes that all carbon, oxygen, and nitrogen atoms are macronutrients. However, this is acceptable only if endorsing an organism perspective. An atom per se may be a macronutrient, but not necessarily. Consider, for instance, a carbon atom trapped forever in a deep soil carbon stock. We currently included ChEBI atom classes as not necessarily conflicting with ClimOO purposes and to avoid duplication. However, we envision discussions with ChEBI curators, and revisions of the model may follow."""@en .
+
+
 ###  http://purl.obolibrary.org/obo/CHEBI_25806
 <http://purl.obolibrary.org/obo/CHEBI_25806> rdfs:comment """ClimOO Ontology comment:
 For ClimOO purposes, we currently only include the upper-level class of the ChEBI oxygen molecule hierarchy. Please refer to ChEBI for a complete account."""@en .
@@ -1923,12 +1933,10 @@ http://purl.obolibrary.org/obo/ENVO_1000745""" ;
                                                                      ]
                                                 ]
                                               )
-                                ] ,
-                                [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000087> ;
-                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33937>
                                 ] ;
-                rdfs:comment "We recreated this class on the basis of the corresponding ChEBI class. ChEBI axiomatizes this class beyond the purposes of ClimOO. We envision discussions with subject matter experts. This class may be deprecated in favor of a more general class implemented in ChEBI after discussions. We refer this class directly to the corresponding ChEBI upper-level classes." ;
+                rdfs:comment """ClimOO Ontology comment:
+ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the macronutrient role class. ChEBI assumes that all carbon, oxygen, and nitrogen atoms are macronutrients. However, this is acceptable only if endorsing an organism perspective. An atom per se may be a macronutrient, but not necessarily. Consider, for instance, a carbon atom trapped forever in a deep soil carbon stock. We currently included ChEBI atom classes as not necessarily conflicting with ClimOO purposes and to avoid duplication. However, we envision discussions with ChEBI curators, and revisions of the model may follow."""@en ,
+                             "We recreated this class on the basis of the corresponding ChEBI class. ChEBI axiomatizes this class beyond the purposes of ClimOO. We envision discussions with subject matter experts. This class may be deprecated in favor of a more general class implemented in ChEBI after discussions. We refer this class directly to the corresponding ChEBI upper-level classes." ;
                 rdfs:label "carbon atom" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "see here: https://goldbook.iupac.org/terms/view/C00821" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://purl.obolibrary.org/obo/CHEBI_27594" ;
@@ -2029,13 +2037,13 @@ http://purl.obolibrary.org/obo/ENVO_1000745""" ;
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000408
 :ClimOO_0000408 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
-                                _:genid373 ;
+                                _:genid372 ;
                 rdfs:label "carbon sequestration process" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A process where some carbon molecules are captured from the atmosphere and fixed in a carbon sink through biological or physical means."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://purl.obolibrary.org/obo/ENVO_04000015 ; https://unterm.un.org/unterm2/en/view/b5e99815-15d6-444b-8633-745d57e73007" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
-_:genid373 owl:intersectionOf ( :ClimOO_0000320
+_:genid372 owl:intersectionOf ( :ClimOO_0000320
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                    owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
@@ -2061,7 +2069,7 @@ _:genid373 owl:intersectionOf ( :ClimOO_0000320
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ClimOO_0000408 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid373 ;
+   owl:annotatedTarget _:genid372 ;
    rdfs:comment "This axiom needs to be implemented with respect to specifying that sinks are carbon sinks."@en
  ] .
 
@@ -2722,13 +2730,13 @@ The original model seems primarily to refer to this class and subclasses for hum
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Ozone-depleting_Substances
 :Emission_of_Ozone-depleting_Substances rdf:type owl:Class ;
                                         rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                        _:genid503 ;
+                                                        _:genid502 ;
                                         rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                         rdfs:label "emission of ozone-depleting substances"@en ;
                                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid503 rdf:type owl:Restriction ;
+_:genid502 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Chloroflurocarbon
@@ -2739,7 +2747,7 @@ _:genid503 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Ozone-depleting_Substances ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid503 ;
+   owl:annotatedTarget _:genid502 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of ozone depleting substance should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -2749,13 +2757,13 @@ this axiom is provisional. Reference to other types of ozone depleting substance
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Tropospheric_Ozone_Precursors
 :Emission_of_Tropospheric_Ozone_Precursors rdf:type owl:Class ;
                                            rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                           _:genid508 ;
+                                                           _:genid507 ;
                                            rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                            rdfs:label "emission of tropospheric ozone precursors"@en ;
                                            <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid508 rdf:type owl:Restriction ;
+_:genid507 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Methane
@@ -2766,7 +2774,7 @@ _:genid508 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Tropospheric_Ozone_Precursors ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid508 ;
+   owl:annotatedTarget _:genid507 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of tropospheric ozone precursors should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -3423,11 +3431,11 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 ###  https://www.w3id.org/climoo/climoo-sdc2#Hydrospheric_Physical_Process
 :Hydrospheric_Physical_Process rdf:type owl:Class ;
                                rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/NaturalProcess> ,
-                                               _:genid624 ;
+                                               _:genid623 ;
                                rdfs:label "hydrospheric physical process"@en ;
                                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid624 owl:intersectionOf ( :ClimOO_0000304
+_:genid623 owl:intersectionOf ( :ClimOO_0000304
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                    owl:someValuesFrom :Hydrologic_Material_Entity
@@ -3438,7 +3446,7 @@ _:genid624 owl:intersectionOf ( :ClimOO_0000304
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Hydrospheric_Physical_Process ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid624 ;
+   owl:annotatedTarget _:genid623 ;
    rdfs:comment """ClimOO Ontology comment:
 revisions may specify axioms with respect to cryospheric and more generally hydrospheric material entities."""@en
  ] .
@@ -4612,18 +4620,18 @@ These classes required further implementations."""@en ;
                                                           ) ;
                                        rdf:type owl:Class
                                      ] ,
-                                     _:genid833 ;
+                                     _:genid832 ;
                      rdfs:label "saltwater intrusion"@en ;
                      <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid833 rdf:type owl:Restriction ;
+_:genid832 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
             owl:someValuesFrom :Water .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Saltwater_Intrusion ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid833 ;
+   owl:annotatedTarget _:genid832 ;
    rdfs:comment "Implementations will specify this axiom concerning the type of water."@en
  ] .
 
