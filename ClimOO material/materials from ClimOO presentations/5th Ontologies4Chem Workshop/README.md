@@ -1,4 +1,4 @@
-# Presentation "PlasticO: An ontology for plastic and plastic pollution
+# Presentation "PlasticO: An ontology for plastic and plastic pollution"
 
 
 ## Description
