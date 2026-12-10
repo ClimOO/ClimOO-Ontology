@@ -10,6 +10,7 @@
                                            owl:versionIRI :sdc2-v1.0.0 ;
                                            owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/cco-imports.ttl> ,
                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/chebi-imports.ttl> ,
+                                                       <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/ncbitaxon-imports.ttl> ,
                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/pato-imports.ttl> ,
                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/pato-imports2.ttl> ,
                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/sdc2%20imports/pmdco-imports.ttl> ,
