@@ -28,6 +28,14 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 #    Classes
 #################################################################
 
+###  http://purl.obolibrary.org/obo/NCBITaxon_10239
+<http://purl.obolibrary.org/obo/NCBITaxon_10239> rdfs:subClassOf <http://purl.obolibrary.org/obo/NCBITaxon_1> ;
+                                                 rdfs:comment """ClimOO Ontology comment:
+This class has been imported from PCO. PCO does not import the NCBITaxon root class. As ClimOO does, we move it to the original ontology hierarchical position.
+
+http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
+
+
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000610
 <https://w3id.org/climoo/climoo-picco#ClimOO_0000610> rdf:type owl:Class ;
                                                       rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000611> ,
