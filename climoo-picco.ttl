@@ -97,6 +97,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                                                                            ]
                                                                       ] ,
                                                                       [ rdf:type owl:Restriction ;
+                                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                        owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_131567>
+                                                                      ] ,
+                                                                      [ rdf:type owl:Restriction ;
                                                                         owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                                                         owl:someValuesFrom [ rdf:type owl:Class ;
                                                                                              owl:complementOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000612>
@@ -113,7 +117,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000614
 <https://w3id.org/climoo/climoo-picco#ClimOO_0000614> rdf:type owl:Class ;
-                                                      rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000613> ;
+                                                      rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000613> ,
+                                                                      [ rdf:type owl:Restriction ;
+                                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                        owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                                                      ] ;
                                                       rdfs:label "microbial anaerobic respiration process"@en ;
                                                       <http://www.w3.org/2004/02/skos/core#definition> "An anaerobic respiration process that pertains to some microorganisms."@en ;
                                                       <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -130,6 +138,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                                                      <https://www.w3id.org/sco#SCO_0000009>
                                                                    )
                                                      ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_131567>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
@@ -153,7 +165,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000419
 :ClimOO_0000419 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000418 ;
+                rdfs:subClassOf :ClimOO_0000418 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                ] ;
                 rdfs:label "microbial aerobic respiration process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An aerobic respiration process that pertains to some microorganisms."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -293,6 +309,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                                                      <https://www.w3id.org/sco#SCO_0000009>
                                                                    )
                                                      ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
                                 ] ;
                 rdfs:label "biofilm formation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biological process in which microorganisms, including bacteria and microalgae, grow, adhering to each other and to a surface in a layered structure, due to the production of an extracellular polymeric substance (EPS) matrix, resulting in changes in the microorganisms' growth rate and gene transcription."@en ;
@@ -353,7 +373,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000434
 :ClimOO_0000434 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000433 ;
+                rdfs:subClassOf :ClimOO_0000433 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                ] ;
                 rdfs:label "microbial biomass - quality"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biomass that inheres in a bearer in virtue of the total amount of microorganisms that are part of such bearer."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://opendata.inrae.fr/PO2/Ontology/TransformON/c_NtH53B" ;
@@ -412,6 +436,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
                                 ] ;
                 rdfs:comment "We envision implementations of this class with respect to different microbial populations, alternative interpretations of biodiversity, and related indexes."@en ;
                 rdfs:label "soil microbial diversity"@en ;
@@ -425,8 +453,12 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
                                 ] ;
-                rdfs:label "soil microbial composition"@en ;
+                rdfs:label "soil microbial composition - quality"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A quality of soil given by the presence of resident microorganisms."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
@@ -459,7 +491,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000441
 :ClimOO_0000441 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000440 ;
+                rdfs:subClassOf :ClimOO_0000440 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                ] ;
                 rdfs:label "plastic debris-driven alteration process of soil microbe metabolism"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A process that occurs in soil caused by some plastic debris and has as its output the resident microbial communities with a different metabolism."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -468,6 +504,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000442
 :ClimOO_0000442 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000440 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom [ owl:intersectionOf ( :ClimOO_0000434
@@ -487,6 +527,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000443
 :ClimOO_0000443 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000440 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
+                                ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom :ClimOO_0000439
@@ -697,7 +741,12 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000459
 :ClimOO_0000459 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000458 ;
+                rdfs:subClassOf :ClimOO_0000458 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_33208>
+                                ] ;
+                rdfs:comment "Here, we use the term “animal in a common-sense meaning, restricting to Metazoa, including humans."@en ;
                 rdfs:label "animal ingestion of plastic debris"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris ingestion process that has, as main participant, an animal."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -705,7 +754,12 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000460
 :ClimOO_0000460 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000457 ;
+                rdfs:subClassOf :ClimOO_0000457 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_33208>
+                                ] ;
+                rdfs:comment "Here, we use the term “animal in a common-sense meaning, restricting to Metazoa, including humans."@en ;
                 rdfs:label "animal inhalation of plastic debris aerosol"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris aerosol inhalation process that has, as main participant, an animal."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -713,7 +767,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000461
 :ClimOO_0000461 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000460 ;
+                rdfs:subClassOf :ClimOO_0000460 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                ] ;
                 rdfs:label "human inhalation of plastic debris aerosol"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An animal inhalation of plastic debris aerosol that has, as main participant, a human."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -721,7 +779,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000462
 :ClimOO_0000462 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000459 ;
+                rdfs:subClassOf :ClimOO_0000459 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                ] ;
                 rdfs:label "human ingestion of plastic debris"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An animal ingestion of plastic debris that has, as main participant, a human."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -733,6 +795,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PCO_0000049>
                                 ] ;
                 rdfs:comment "Reference to the process and ice can be added as needed."@en ;
                 rdfs:label "soil microbe activity - quality"@en ;
@@ -763,7 +829,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000466
 :ClimOO_0000466 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000465 ;
+                rdfs:subClassOf :ClimOO_0000465 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
+                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                ] ;
                 rdfs:comment "Additional classes and axioms are needed to finalize the model of plastic-debris toxicity, such as classes for tracking toxicity processes and axioms for debris agency."@en ;
                 rdfs:label "plastic debris-induced ecotoxicity"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A ecotoxicity that is caused by a plastic debris particle."@en ;
@@ -796,7 +866,12 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000468
 :ClimOO_0000468 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000467 ;
+                rdfs:subClassOf :ClimOO_0000467 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_33208>
+                                ] ;
+                rdfs:comment "Here, we use the term “animal in a common-sense meaning, restricting to Metazoa, including humans."@en ;
                 rdfs:label "animal plastic debris-driven suffocation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A suffocation process that has an animal as the participant in which the lack of oxygen occurs."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -804,7 +879,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000469
 :ClimOO_0000469 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000468 ;
+                rdfs:subClassOf :ClimOO_0000468 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                ] ;
                 rdfs:label "human plastic debris-driven suffocation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "plastic debris-driven soffocation process that has a human as the participant in which the lack of oxygen occurs."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
