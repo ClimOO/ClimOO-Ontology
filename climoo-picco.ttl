@@ -40,7 +40,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 <https://w3id.org/climoo/climoo-picco#ClimOO_0000611> rdf:type owl:Class ;
                                                       rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ,
                                                                       [ rdf:type owl:Restriction ;
-                                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                        owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                                                         owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                                       ] ;
                                                       rdfs:label "soil CO2 emission process"@en ;
@@ -50,6 +50,15 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000613
 <https://w3id.org/climoo/climoo-picco#ClimOO_0000613> rdf:type owl:Class ;
                                                       rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
+                                                                      [ rdf:type owl:Restriction ;
+                                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                                                        owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                                             owl:unionOf ( <https://www.w3id.org/sco#SCO_0000007>
+                                                                                                           <https://www.w3id.org/sco#SCO_0000008>
+                                                                                                           <https://www.w3id.org/sco#SCO_0000009>
+                                                                                                         )
+                                                                                           ]
+                                                                      ] ,
                                                                       [ rdf:type owl:Restriction ;
                                                                         owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                                                         owl:someValuesFrom [ rdf:type owl:Class ;
@@ -76,6 +85,15 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000418
 :ClimOO_0000418 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/sco#SCO_0000007>
+                                                                     <https://www.w3id.org/sco#SCO_0000008>
+                                                                     <https://www.w3id.org/sco#SCO_0000009>
+                                                                   )
+                                                     ]
+                                ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000612>
@@ -139,7 +157,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
                 rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020115> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000160>
                                                        [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
                                                          owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                                        ]
                                                      ) ;
@@ -168,14 +186,6 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000424 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000265> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                  owl:someValuesFrom [ rdf:type owl:Class ;
-                                                       owl:unionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230>
-                                                                     <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000261>
-                                                                   )
-                                                     ]
-                                ] ,
-                                [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#atmosphere>
                                 ] ,
@@ -193,6 +203,14 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
                                                                           ) ;
                                                        rdf:type owl:Class
                                                      ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230>
+                                                                     <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000261>
+                                                                   )
+                                                     ]
                                 ] ;
                 rdfs:comment "Subclasses for specific points of deposition and delivery means can be added as needed."@en ;
                 rdfs:label "airborne plastic deposition"@en ;
@@ -205,7 +223,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000425 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000426 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:comment "Reference to microorganism colonization and biofilm formation phases can be added as needed."@en ,
@@ -219,7 +237,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000426 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000427 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:label "biofilm formation process on plastic debris"@en ;
@@ -380,11 +398,20 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000440 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/sco#SCO_0000020>
+                                                                     <https://www.w3id.org/sco#SCO_0000021>
+                                                                     <https://www.w3id.org/sco#SCO_0000022>
+                                                                   )
+                                                     ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:comment "This class and the related subclasses are provisional. As soon as a solid representation of causation is available, we envision implementing this model. Subclasses for specific types of alterations can be added as needed."@en ;
@@ -485,10 +512,9 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 
 ###  https://www.w3id.org/climoo/climoo-picco#ClimOO_0000448
 :ClimOO_0000448 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000448 ,
-                                <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000247>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -529,7 +555,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
                                   rdf:type owl:Class
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:label "release process of GHG emissions from plastic debris degradation process"@en ;
@@ -560,7 +586,7 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000454 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000451 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:label "release process of GHG emissions from soil plastic debris degradation process"@en ;
@@ -590,7 +616,16 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000457 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/sco#SCO_0000007>
+                                                                     <https://www.w3id.org/sco#SCO_0000008>
+                                                                     <https://www.w3id.org/sco#SCO_0000009>
+                                                                   )
+                                                     ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom :ClimOO_0000422
                                 ] ;
                 rdfs:comment "This terminology is usually employed with respect to animals. We created subclasses accordingly."@en ;
@@ -605,7 +640,16 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000458 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/sco#SCO_0000007>
+                                                                     <https://www.w3id.org/sco#SCO_0000008>
+                                                                     <https://www.w3id.org/sco#SCO_0000009>
+                                                                   )
+                                                     ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:comment "This terminology is usually employed with respect to animals. We created subclasses accordingly."@en ;
@@ -693,7 +737,16 @@ Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
 :ClimOO_0000467 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://www.w3id.org/sco#SCO_0000007>
+                                                                     <https://www.w3id.org/sco#SCO_0000008>
+                                                                     <https://www.w3id.org/sco#SCO_0000009>
+                                                                   )
+                                                     ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "plastic debris-driven asphyxiation process"@en ;
