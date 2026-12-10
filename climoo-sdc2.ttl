@@ -1432,7 +1432,8 @@ For definitions, see,  for instance, here: https://unterm.un.org/unterm2/en/view
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000336
 :ClimOO_0000336 rdf:type owl:Class ;
-                rdfs:subClassOf :Emission_of_Aerosols ;
+                rdfs:subClassOf :Emission_of_Aerosols ,
+                                :Human-induced_Greenhouse_Gas_Emission ;
                 rdfs:label "human-induced emission of aerosols"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -1617,28 +1618,35 @@ area of mountain glaciers\" could be use to refer to two-dimensional spatial are
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000356
 :ClimOO_0000356 rdf:type owl:Class ;
-                rdfs:subClassOf :Emission_of_Non-CO2_Greenhouse_Gas ;
+                rdfs:subClassOf :Emission_of_Non-CO2_Greenhouse_Gas ,
+                                :Human-induced_Greenhouse_Gas_Emission ;
                 rdfs:label "human-induced emission of non-CO2 greenhouse gas"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000357
 :ClimOO_0000357 rdf:type owl:Class ;
-                rdfs:subClassOf :Emission_of_Ozone-depleting_Substances ;
+                rdfs:subClassOf :Emission_of_Ozone-depleting_Substances ,
+                                :Human-induced_Greenhouse_Gas_Emission ;
                 rdfs:label "human-induced emission of ozone-depleting substances"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000358
 :ClimOO_0000358 rdf:type owl:Class ;
-                rdfs:subClassOf :Emission_of_Tropospheric_Ozone_Precursors ;
+                rdfs:subClassOf :Emission_of_Tropospheric_Ozone_Precursors ,
+                                :Human-induced_Greenhouse_Gas_Emission ;
                 rdfs:label "human-induced emission of tropospheric ozone precursors"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000359
 :ClimOO_0000359 rdf:type owl:Class ;
-                rdfs:subClassOf :Damming ;
+                rdfs:subClassOf :Damming ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                ] ;
                 rdfs:label "human-induced damming"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -1985,13 +1993,13 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000408
 :ClimOO_0000408 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
-                                _:genid347 ;
+                                _:genid348 ;
                 rdfs:label "carbon sequestration process" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A process where some carbon molecules are captured from the atmosphere and fixed in a carbon sink through biological or physical means."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://purl.obolibrary.org/obo/ENVO_04000015 ; https://unterm.un.org/unterm2/en/view/b5e99815-15d6-444b-8633-745d57e73007" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
-_:genid347 owl:intersectionOf ( :ClimOO_0000320
+_:genid348 owl:intersectionOf ( :ClimOO_0000320
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                    owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
@@ -2017,7 +2025,7 @@ _:genid347 owl:intersectionOf ( :ClimOO_0000320
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ClimOO_0000408 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid347 ;
+   owl:annotatedTarget _:genid348 ;
    rdfs:comment "This axiom needs to be implemented with respect to specifying that sinks are carbon sinks."@en
  ] .
 
@@ -2675,13 +2683,13 @@ The original model seems primarily to refer to this class and subclasses for hum
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Ozone-depleting_Substances
 :Emission_of_Ozone-depleting_Substances rdf:type owl:Class ;
                                         rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                        _:genid475 ;
+                                                        _:genid476 ;
                                         rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                         rdfs:label "emission of ozone-depleting substances"@en ;
                                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid475 rdf:type owl:Restriction ;
+_:genid476 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Chloroflurocarbon
@@ -2692,7 +2700,7 @@ _:genid475 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Ozone-depleting_Substances ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid475 ;
+   owl:annotatedTarget _:genid476 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of ozone depleting substance should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -2702,13 +2710,13 @@ this axiom is provisional. Reference to other types of ozone depleting substance
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Tropospheric_Ozone_Precursors
 :Emission_of_Tropospheric_Ozone_Precursors rdf:type owl:Class ;
                                            rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                           _:genid480 ;
+                                                           _:genid481 ;
                                            rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                            rdfs:label "emission of tropospheric ozone precursors"@en ;
                                            <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid480 rdf:type owl:Restriction ;
+_:genid481 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Methane
@@ -2719,7 +2727,7 @@ _:genid480 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Tropospheric_Ozone_Precursors ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid480 ;
+   owl:annotatedTarget _:genid481 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of tropospheric ozone precursors should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -3271,7 +3279,11 @@ We currently include these classes as relevant for climate change. However, we e
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#Human-induced_Greenhouse_Gas_Emission
 :Human-induced_Greenhouse_Gas_Emission rdf:type owl:Class ;
-                                       rdfs:subClassOf :Emission_of_Greenhouse_Gas ;
+                                       rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                                       ] ;
                                        rdfs:comment """ClimOO Ontology comment:
 we revised this class axiomatization to comply with BFO modelling prescriptions and establish a viable representation of the domain."""@en ;
                                        rdfs:label "human-induced greenhouse gas emission"@en ;
@@ -3282,6 +3294,10 @@ we revised this class axiomatization to comply with BFO modelling prescriptions 
 :Human-induced_Increase_in_Greenhouse_Gas_Concentration rdf:type owl:Class ;
                                                         rdfs:subClassOf :Increase_of_Greenhouse_Gas_Concentration ,
                                                                         [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                                                          owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
                                                                           owl:onProperty <http://purl.obolibrary.org/obo/RO_0002427> ;
                                                                           owl:someValuesFrom :Human-induced_Greenhouse_Gas_Emission
                                                                         ] ;
@@ -3291,7 +3307,11 @@ we revised this class axiomatization to comply with BFO modelling prescriptions 
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#Human-induced_Warming
 :Human-induced_Warming rdf:type owl:Class ;
-                       rdfs:subClassOf :Global_Warming ;
+                       rdfs:subClassOf :Global_Warming ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/NCBITaxon_9606>
+                                       ] ;
                        rdfs:label "human-induced warming"@en ;
                        <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -3368,11 +3388,11 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 ###  https://www.w3id.org/climoo/climoo-sdc2#Hydrospheric_Physical_Process
 :Hydrospheric_Physical_Process rdf:type owl:Class ;
                                rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/NaturalProcess> ,
-                                               _:genid593 ;
+                                               _:genid597 ;
                                rdfs:label "hydrospheric physical process"@en ;
                                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid593 owl:intersectionOf ( :ClimOO_0000304
+_:genid597 owl:intersectionOf ( :ClimOO_0000304
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                    owl:someValuesFrom :Hydrologic_Material_Entity
@@ -3383,7 +3403,7 @@ _:genid593 owl:intersectionOf ( :ClimOO_0000304
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Hydrospheric_Physical_Process ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid593 ;
+   owl:annotatedTarget _:genid597 ;
    rdfs:comment """ClimOO Ontology comment:
 revisions may specify axioms with respect to cryospheric and more generally hydrospheric material entities."""@en
  ] .
@@ -4485,18 +4505,18 @@ These classes required further implementations."""@en ;
                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                        owl:someValuesFrom :ClimOO_0000403
                                      ] ,
-                                     _:genid768 ;
+                                     _:genid772 ;
                      rdfs:label "saltwater intrusion"@en ;
                      <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid768 rdf:type owl:Restriction ;
+_:genid772 rdf:type owl:Restriction ;
             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom :Water .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Saltwater_Intrusion ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid768 ;
+   owl:annotatedTarget _:genid772 ;
    rdfs:comment "Implementations will specify this axiom concerning the type of water."@en
  ] .
 
