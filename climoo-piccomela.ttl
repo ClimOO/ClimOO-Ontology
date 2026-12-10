@@ -1639,7 +1639,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000468
 :ClimOO_0000468 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000202> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000201> ;
                 rdfs:label "agriplastic recycling process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A recycling process of synthetic polymer molecules that applies to some recyclable polymer molecules constituting a portion of synthetic polymer-based material composing some agriplastic waste."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -1712,9 +1712,9 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000477
 :ClimOO_0000477 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000266> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000284> ;
                 rdfs:label "planned agriplastic transportation process in agriculture"@en ;
-                <http://www.w3.org/2004/02/skos/core#definition> "A transportation process that has, as the main participant, an agriplastic object in an agricultural system."@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A planned transportation process that has, as the main participant, an agriplastic object in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
@@ -1784,8 +1784,8 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000486
 :ClimOO_0000486 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000272> ;
-                rdfs:label "agriplastic mineralization"@en ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000271> ;
+                rdfs:label "agriplastic biomineralization"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A polymer biomineralization process that applies to some biodegradable polymer molecules constituting some portions of biodegradable polymer-based material composing some agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
@@ -1793,14 +1793,14 @@ _:genid192 rdf:type owl:Restriction ;
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000487
 :ClimOO_0000487 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000486 ;
-                rdfs:label "agriplastic mineralization in agriculture"@en ;
+                rdfs:label "agriplastic biomineralization in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An agriplastic mineralization that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000488
 :ClimOO_0000488 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000413> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000412> ;
                 rdfs:label "portion of agricultural soil organic carbon"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of soil organic carbon that is part of a portion of soil in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -1808,7 +1808,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000489
 :ClimOO_0000489 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000433> ;
+                rdfs:subClassOf :ClimOO_0000432 ;
                 rdfs:label "process of weed and crop competition in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A weed and crop competition process that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -1985,7 +1985,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000511
 :ClimOO_0000511 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000164> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163> ;
                 rdfs:label "agriplastic debris particle"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris particle that is or derives from an agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2010,7 +2010,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000513
 :ClimOO_0000513 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000515 ;
+                rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "apple farming process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An agricultural process that occurs in an apple farming system for the sake of apple growth, production, and harvest."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2237,7 +2237,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000539
 :ClimOO_0000539 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000222> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
                 rdfs:label "usage process of agriplastics"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A usage process of some piece of synthetic polymer-based material that has, as the main participant, an agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2326,7 +2326,7 @@ _:genid192 rdf:type owl:Restriction ;
 
 ###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000550
 :ClimOO_0000550 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000422> ;
+                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000421> ;
                 rdfs:comment "Microplastic particles can derive from agriplastics or other plastic sources."@en ;
                 rdfs:label "apple tree uptake process of microplastic debris in orchards"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plant uptake process of microplastics that occurs in an orchard, and microplastic particles enter an apple tree."@en ;

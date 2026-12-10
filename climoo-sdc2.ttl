@@ -365,10 +365,6 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
                                                      )
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
-                                         owl:someValuesFrom :Gas
-                                       ] ,
-                                       [ rdf:type owl:Restriction ;
                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000177> ;
                                          owl:someValuesFrom :atmosphere
                                        ] ;
@@ -387,7 +383,7 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 :Atmospheric_Oxygen rdf:type owl:Class ;
                     rdfs:subClassOf :Oxygen ,
                                     [ rdf:type owl:Restriction ;
-                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000177> ;
                                       owl:someValuesFrom :atmosphere
                                     ] ;
                     rdfs:label "portion of atmospheric oxygen"@en ;
@@ -405,7 +401,7 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 :Atmospheric_Water_Vapor rdf:type owl:Class ;
                          rdfs:subClassOf :Water_Vapor ,
                                          [ rdf:type owl:Restriction ;
-                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000177> ;
                                            owl:someValuesFrom :atmosphere
                                          ] ;
                          rdfs:label "portion of atmospheric water vapor"@en ;
@@ -495,12 +491,12 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 :CO2_Sink rdf:type owl:Class ;
           rdfs:subClassOf :Sink ,
                           [ rdf:type owl:Restriction ;
-                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000111> ;
-                            owl:someValuesFrom :ClimOO_0000402
+                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000174> ;
+                            owl:someValuesFrom :Carbon_Dioxide
                           ] ,
                           [ rdf:type owl:Restriction ;
                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000174> ;
-                            owl:someValuesFrom :Carbon_Dioxide
+                            owl:someValuesFrom :ClimOO_0000402
                           ] ;
           rdfs:comment """ClimOO Ontoloy comment:
 We did not include original subclasses, as those classes should be modeled by reclassifying ocean and land classes as CO2 sinks via axiomatization if needed.
@@ -615,7 +611,7 @@ We envision discussions with subject matter experts and implementations concerni
 :Change_in_Atmospheric_Temperature rdf:type owl:Class ;
                                    rdfs:subClassOf :Atmospheric_Change ,
                                                    [ rdf:type owl:Restriction ;
-                                                     owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                     owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                      owl:someValuesFrom <http://purl.obolibrary.org/obo/PATO_0000146>
                                                    ] ;
                                    rdfs:label "change in atmospheric temperature"@en ;
@@ -634,10 +630,6 @@ We envision discussions with subject matter experts and implementations concerni
                                 rdfs:subClassOf :Cryospheric_Change ,
                                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                       ]
-                                                                       [ rdf:type owl:Restriction ;
-                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                          owl:someValuesFrom :ClimOO_0000403
                                                                        ]
                                                                        [ rdf:type owl:Restriction ;
@@ -648,11 +640,11 @@ We envision discussions with subject matter experts and implementations concerni
                                                   rdf:type owl:Class
                                                 ] ,
                                                 [ rdf:type owl:Restriction ;
-                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                   owl:someValuesFrom :ClimOO_0000330
                                                 ] ,
                                                 [ rdf:type owl:Restriction ;
-                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                   owl:someValuesFrom :Glacier
                                                 ] ;
                                 rdfs:label "change in glacier mass balance"@en ;
@@ -671,10 +663,6 @@ We envision discussions with subject matter experts and implementations concerni
                           rdfs:subClassOf :Cryospheric_Change ,
                                           [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                 ]
-                                                                 [ rdf:type owl:Restriction ;
-                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                    owl:someValuesFrom :ClimOO_0000403
                                                                  ]
                                                                  [ rdf:type owl:Restriction ;
@@ -685,7 +673,7 @@ We envision discussions with subject matter experts and implementations concerni
                                             rdf:type owl:Class
                                           ] ,
                                           [ rdf:type owl:Restriction ;
-                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                             owl:someValuesFrom :Ice
                                           ] ;
                           rdfs:label "change in sea ice extent"@en ;
@@ -695,34 +683,19 @@ We envision discussions with subject matter experts and implementations concerni
 ###  https://www.w3id.org/climoo/climoo-sdc2#Change_in_Terrestrial_Water_Storage
 :Change_in_Terrestrial_Water_Storage rdf:type owl:Class ;
                                      rdfs:subClassOf :Hydrospheric_Change ,
-                                                     [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                              owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                            ]
-                                                                            [ rdf:type owl:Restriction ;
-                                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                              owl:someValuesFrom :ClimOO_0000403
-                                                                            ]
-                                                                            [ rdf:type owl:Restriction ;
-                                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                              owl:someValuesFrom :Water
-                                                                            ]
-                                                                          ) ;
-                                                       rdf:type owl:Class
-                                                     ] ,
-                                                     _:genid98 ;
+                                                     _:genid86 ;
                                      rdfs:label "change in terrestrial water storage"@en ;
                                      <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid98 rdf:type owl:Restriction ;
+_:genid86 rdf:type owl:Restriction ;
            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
            owl:someValuesFrom :Water_Storage .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Change_in_Terrestrial_Water_Storage ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid98 ;
-   rdfs:comment "This axiom requires revisions to represent water storaging on land."@en
+   owl:annotatedTarget _:genid86 ;
+   rdfs:comment "This axiom requires revisions to specifically represent terrestrial water storaging."@en
  ] .
 
 
@@ -753,10 +726,6 @@ _:genid98 rdf:type owl:Restriction ;
                                     rdfs:subClassOf :Cryospheric_Change ,
                                                     [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                             owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                           ]
-                                                                           [ rdf:type owl:Restriction ;
-                                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                              owl:someValuesFrom :ClimOO_0000403
                                                                            ]
                                                                            [ rdf:type owl:Restriction ;
@@ -767,7 +736,7 @@ _:genid98 rdf:type owl:Restriction ;
                                                       rdf:type owl:Class
                                                     ] ,
                                                     [ rdf:type owl:Restriction ;
-                                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                       owl:someValuesFrom :Ice
                                                     ] ;
                                     rdfs:label "change in the thickness of sea ice"@en ;
@@ -1301,20 +1270,9 @@ http://www.semanticweb.org/Davarpanah-Babaie/ontologies/2021/9/ClimateOnSDG1267#
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000324
 :ClimOO_0000324 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
-                                [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom :ClimOO_0000403
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom :Water
-                                                       ]
-                                                     ) ;
-                                  rdf:type owl:Class
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                  owl:someValuesFrom :Water
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
@@ -1370,16 +1328,9 @@ https://doi.org/10.1086/284880"""@en ;
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000328
 :ClimOO_0000328 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
-                                [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom :ClimOO_0000403
-                                                       ]
-                                                     ) ;
-                                  rdf:type owl:Class
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                  owl:someValuesFrom :ClimOO_0000403
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
@@ -1695,16 +1646,16 @@ area of mountain glaciers\" could be use to refer to two-dimensional spatial are
 :ClimOO_0000361 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/PATO_0000146>
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                  owl:someValuesFrom :Water_Availability
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                   owl:someValuesFrom :Precipitation_Deficit
-                                ] ,
-                                [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                  owl:someValuesFrom :Water_Availability
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://www.ontologyrepository.com/CommonCoreOntologies/process_starts> ;
@@ -1877,7 +1828,7 @@ http://purl.obolibrary.org/obo/ENVO_1000745""" ;
 :ClimOO_0000400 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000399 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
                                   owl:someValuesFrom :ClimOO_0000401
                                 ] ;
                 rdfs:label "soil layer" ;
@@ -1904,10 +1855,6 @@ http://purl.obolibrary.org/obo/ENVO_1000745""" ;
                                                                      ]
                                                 ]
                                               )
-                                ] ,
-                                [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000177> ;
-                                  owl:someValuesFrom :ClimOO_0000401
                                 ] ;
                 rdfs:label "portion of soil" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of matter that is part of or originates from the uppermost layer of the Earth, is mainly composed of minerals, varying proportions of sand, silt, and clay, organic material such as humus, interstitial gases, liquids, and a variegated range of resident micro- and macroorganisms, and is usually able to support upper organic life." ;
@@ -1974,7 +1921,7 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/NaturalProcess> ,
                                 [ owl:intersectionOf ( :ClimOO_0000304
                                                        [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                          owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_24431>
                                                        ]
                                                      ) ;
@@ -1994,11 +1941,11 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom :ClimOO_0000403
                                 ] ;
                 rdfs:label "water cycling process" ;
-                <http://www.w3.org/2004/02/skos/core#definition> "A biogeochemical cycling process that has as main participants some water molecules." ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A biogeochemical cycling process that has as main participants some water molecule."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
@@ -2006,11 +1953,11 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
 :ClimOO_0000406 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000404 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25555>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_51143>
                                 ] ;
                 rdfs:label "nitrogen cycling process" ;
@@ -2022,11 +1969,11 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
 :ClimOO_0000407 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000404 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33582>
                                 ] ;
                 rdfs:label "carbon cycling process" ;
@@ -2037,13 +1984,13 @@ ChEBI classes for carbon, oxygen, and nitrogen atoms are axiomatized towards the
 ###  https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000408
 :ClimOO_0000408 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
-                                _:genid372 ;
+                                _:genid347 ;
                 rdfs:label "carbon sequestration process" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A process where some carbon molecules are captured from the atmosphere and fixed in a carbon sink through biological or physical means."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://purl.obolibrary.org/obo/ENVO_04000015 ; https://unterm.un.org/unterm2/en/view/b5e99815-15d6-444b-8633-745d57e73007" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
-_:genid372 owl:intersectionOf ( :ClimOO_0000320
+_:genid347 owl:intersectionOf ( :ClimOO_0000320
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                    owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
@@ -2069,7 +2016,7 @@ _:genid372 owl:intersectionOf ( :ClimOO_0000320
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ClimOO_0000408 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid372 ;
+   owl:annotatedTarget _:genid347 ;
    rdfs:comment "This axiom needs to be implemented with respect to specifying that sinks are carbon sinks."@en
  ] .
 
@@ -2192,7 +2139,7 @@ _:genid372 owl:intersectionOf ( :ClimOO_0000320
                                                          owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
                                                        ]
                                                        [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                          owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33582>
                                                        ]
                                                      ) ;
@@ -2234,7 +2181,7 @@ the quality, and not the corresponding ICE."""@en
 :ClimOO_0000417 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000304 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom :Water_Scarcity
                                 ] ;
                 rdfs:comment "Subclasses for specific subjects of interest, such as fauna, plants, humans, etc., can be added as needed."@en ;
@@ -2256,11 +2203,11 @@ the quality, and not the corresponding ICE."""@en
                                                            rdf:type owl:Class
                                                          ] ,
                                                          [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33306>
                                                                                 ]
                                                                                 [ rdf:type owl:Restriction ;
-                                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_33582>
                                                                                 ]
                                                                               ) ;
@@ -2340,7 +2287,7 @@ the quality, and not the corresponding ICE."""@en
               rdfs:subClassOf :ClimOO_0000320 ,
                               [ rdf:type owl:Restriction ;
                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
+                                owl:someValuesFrom :ClimOO_0000403
                               ] ,
                               [ rdf:type owl:Restriction ;
                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
@@ -2477,14 +2424,14 @@ we envision discussions with subject matter experts, especially concerning the p
                            rdfs:subClassOf :Atmospheric_Change ,
                                            [ owl:intersectionOf ( <http://www.ontologyrepository.com/CommonCoreOntologies/DecreaseOfQuality>
                                                                   [ rdf:type owl:Restriction ;
-                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                     owl:someValuesFrom :Greenhouse_Gas
                                                                   ]
                                                                 ) ;
                                              rdf:type owl:Class
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                              owl:someValuesFrom :ClimOO_0000355
                                            ] ;
                            rdfs:label "decrease in GHG emissions"@en ;
@@ -2496,11 +2443,15 @@ we envision discussions with subject matter experts, especially concerning the p
                                                  rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/DecreaseOfQuality> ,
                                                                  [ owl:intersectionOf ( :Oceanic_Change
                                                                                         [ rdf:type owl:Restriction ;
-                                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                                                                          owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25806>
+                                                                                        ]
+                                                                                        [ rdf:type owl:Restriction ;
+                                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                           owl:someValuesFrom :Oxygen
                                                                                         ]
                                                                                         [ rdf:type owl:Restriction ;
-                                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                           owl:someValuesFrom :upper_portion_of_ocean
                                                                                         ]
                                                                                       ) ;
@@ -2515,26 +2466,19 @@ we envision discussions with subject matter experts, especially concerning the p
                                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/DecreaseOfQuality> ,
                                                 [ owl:intersectionOf ( :Hydrospheric_Physical_Process
                                                                        [ rdf:type owl:Restriction ;
-                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                          owl:someValuesFrom :Water
                                                                        ]
                                                                        [ rdf:type owl:Restriction ;
-                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                          owl:someValuesFrom :Water_Availability
                                                                        ]
                                                                      ) ;
                                                   rdf:type owl:Class
                                                 ] ,
-                                                [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                       ]
-                                                                       [ rdf:type owl:Restriction ;
-                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                         owl:someValuesFrom :ClimOO_0000403
-                                                                       ]
-                                                                     ) ;
-                                                  rdf:type owl:Class
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                                  owl:someValuesFrom :ClimOO_0000403
                                                 ] ;
                                 rdfs:label "decrease of water availability"@en ;
                                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
@@ -2682,7 +2626,7 @@ The original model seems primarily to refer to this class and subclasses for hum
 :Emission_of_CO2 rdf:type owl:Class ;
                  rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                    owl:someValuesFrom :Carbon_Dioxide
                                  ] ;
                  rdfs:label "emission of CO2"@en ;
@@ -2693,12 +2637,12 @@ The original model seems primarily to refer to this class and subclasses for hum
 :Emission_of_Greenhouse_Gas rdf:type owl:Class ;
                             rdfs:subClassOf :ClimOO_0000320 ,
                                             [ rdf:type owl:Restriction ;
-                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                              owl:someValuesFrom :ClimOO_0000355
+                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                              owl:someValuesFrom :Greenhouse_Gas
                                             ] ,
                                             [ rdf:type owl:Restriction ;
                                               owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                              owl:someValuesFrom :Greenhouse_Gas
+                                              owl:someValuesFrom :ClimOO_0000355
                                             ] ;
                             rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
@@ -2712,7 +2656,7 @@ http://purl.obolibrary.org/obo/ENVO_02500004; http://purl.obolibrary.org/obo/ENV
 :Emission_of_Non-CO2_Greenhouse_Gas rdf:type owl:Class ;
                                     rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
                                                     [ rdf:type owl:Restriction ;
-                                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                       owl:someValuesFrom [ owl:intersectionOf ( :Greenhouse_Gas
                                                                                                 [ rdf:type owl:Class ;
                                                                                                   owl:complementOf :Carbon_Dioxide
@@ -2730,14 +2674,14 @@ The original model seems primarily to refer to this class and subclasses for hum
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Ozone-depleting_Substances
 :Emission_of_Ozone-depleting_Substances rdf:type owl:Class ;
                                         rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                        _:genid502 ;
+                                                        _:genid475 ;
                                         rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                         rdfs:label "emission of ozone-depleting substances"@en ;
                                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid502 rdf:type owl:Restriction ;
-            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+_:genid475 rdf:type owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Chloroflurocarbon
                                                :Halocarbon
@@ -2747,7 +2691,7 @@ _:genid502 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Ozone-depleting_Substances ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid502 ;
+   owl:annotatedTarget _:genid475 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of ozone depleting substance should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -2757,14 +2701,14 @@ this axiom is provisional. Reference to other types of ozone depleting substance
 ###  https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Tropospheric_Ozone_Precursors
 :Emission_of_Tropospheric_Ozone_Precursors rdf:type owl:Class ;
                                            rdfs:subClassOf :Emission_of_Greenhouse_Gas ,
-                                                           _:genid507 ;
+                                                           _:genid480 ;
                                            rdfs:comment """ClimOO Ontology comment:
 The original model seems primarily to refer to this class and subclasses for human-driven phenomena. However, the terminology used and the presence of a specific “Human-induced Greenhouse Gas Emission” class seem to indicate a broader applicability. We included these classes as having a broader applicability beyond human-driven phenomena, and created specific human-focused classes. Implementation may follow."""@en ;
                                            rdfs:label "emission of tropospheric ozone precursors"@en ;
                                            <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid507 rdf:type owl:Restriction ;
-            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+_:genid480 rdf:type owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom [ rdf:type owl:Class ;
                                  owl:unionOf ( :Methane
                                                :Nitrous_Oxide
@@ -2774,7 +2718,7 @@ _:genid507 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Emission_of_Tropospheric_Ozone_Precursors ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid507 ;
+   owl:annotatedTarget _:genid480 ;
    rdfs:comment """ClimOO Ontology comment:
 this axiom is provisional. Reference to other types of tropospheric ozone precursors should be added."""@en ;
    <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional>
@@ -2802,7 +2746,7 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
              rdfs:subClassOf :ClimOO_0000320 ,
                              [ rdf:type owl:Restriction ;
                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                               owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
+                               owl:someValuesFrom :ClimOO_0000403
                              ] ,
                              [ rdf:type owl:Restriction ;
                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
@@ -2846,12 +2790,12 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
 :Exchange_of_CO2 rdf:type owl:Class ;
                  rdfs:subClassOf :ClimOO_0000320 ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                   owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000416>
+                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                   owl:someValuesFrom :Carbon_Dioxide
                                  ] ,
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                   owl:someValuesFrom :Carbon_Dioxide
+                                   owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000416>
                                  ] ;
                  rdfs:label "exchange of CO2"@en ;
                  <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
@@ -2861,7 +2805,7 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
 :Exchange_of_Heat_with_the_Atmosphere rdf:type owl:Class ;
                                       rdfs:subClassOf :Ocean_Physical_Process ,
                                                       [ rdf:type owl:Restriction ;
-                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                         owl:someValuesFrom :atmosphere
                                                       ] ;
                                       rdfs:label "ocean exchange process of heat with the atmosphere"@en ;
@@ -2922,10 +2866,6 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
 ###  https://www.w3id.org/climoo/climoo-sdc2#Freezing
 :Freezing rdf:type owl:Class ;
           rdfs:subClassOf :Cryospheric_Physical_Process ,
-                          [ rdf:type owl:Restriction ;
-                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                            owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                          ] ,
                           [ rdf:type owl:Restriction ;
                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                             owl:someValuesFrom :ClimOO_0000403
@@ -3124,7 +3064,7 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 :Glacial_Mass_Loss rdf:type owl:Class ;
                    rdfs:subClassOf [ owl:intersectionOf ( :Loss_of_Ice_Mass
                                                           [ rdf:type owl:Restriction ;
-                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                             owl:someValuesFrom :ClimOO_0000330
                                                           ]
                                                           [ rdf:type owl:Restriction ;
@@ -3207,7 +3147,7 @@ We did not included subclasses concerning specific levels of warming. Implementa
                        rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/DecreaseOfQuality> ,
                                        [ owl:intersectionOf ( :Terrestrial_Water_Change
                                                               [ rdf:type owl:Restriction ;
-                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                 owl:someValuesFrom :Groundwater
                                                               ]
                                                             ) ;
@@ -3222,26 +3162,22 @@ We did not included subclasses concerning specific levels of warming. Implementa
                       rdfs:subClassOf :Hydrospheric_Physical_Process ,
                                       [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                               owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
+                                                               owl:someValuesFrom :ClimOO_0000335
                                                              ]
                                                              [ rdf:type owl:Restriction ;
                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                               owl:someValuesFrom :ClimOO_0000403
-                                                             ]
-                                                             [ rdf:type owl:Restriction ;
-                                                               owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                               owl:someValuesFrom :Water
+                                                               owl:someValuesFrom :Groundwater_Storage
                                                              ]
                                                            ) ;
                                         rdf:type owl:Class
                                       ] ,
                                       [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                               owl:someValuesFrom :ClimOO_0000335
+                                                               owl:someValuesFrom :ClimOO_0000403
                                                              ]
                                                              [ rdf:type owl:Restriction ;
                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                               owl:someValuesFrom :Groundwater_Storage
+                                                               owl:someValuesFrom :Water
                                                              ]
                                                            ) ;
                                         rdf:type owl:Class
@@ -3431,11 +3367,11 @@ See https://www.w3id.org/climoo/climoo-sdc2#Change_in_Climate_System and https:/
 ###  https://www.w3id.org/climoo/climoo-sdc2#Hydrospheric_Physical_Process
 :Hydrospheric_Physical_Process rdf:type owl:Class ;
                                rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/NaturalProcess> ,
-                                               _:genid623 ;
+                                               _:genid593 ;
                                rdfs:label "hydrospheric physical process"@en ;
                                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid623 owl:intersectionOf ( :ClimOO_0000304
+_:genid593 owl:intersectionOf ( :ClimOO_0000304
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                    owl:someValuesFrom :Hydrologic_Material_Entity
@@ -3446,7 +3382,7 @@ _:genid623 owl:intersectionOf ( :ClimOO_0000304
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Hydrospheric_Physical_Process ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid623 ;
+   owl:annotatedTarget _:genid593 ;
    rdfs:comment """ClimOO Ontology comment:
 revisions may specify axioms with respect to cryospheric and more generally hydrospheric material entities."""@en
  ] .
@@ -3463,7 +3399,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
 :Ice_Sheet rdf:type owl:Class ;
            rdfs:subClassOf :Ice ,
                            [ rdf:type owl:Restriction ;
-                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
+                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
                              owl:someValuesFrom :Ice
                            ] ;
            rdfs:label "portion of ice sheet"@en ;
@@ -3475,26 +3411,14 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                                            rdfs:subClassOf :Increase_of_Greenhouse_Gas_Concentration ,
                                                            [ owl:intersectionOf ( :Atmospheric_Change
                                                                                   [ rdf:type owl:Restriction ;
-                                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                     owl:someValuesFrom :Carbon_Dioxide
                                                                                   ]
                                                                                 ) ;
                                                              rdf:type owl:Class
                                                            ] ,
-                                                           [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                                    owl:someValuesFrom :ClimOO_0000402
-                                                                                  ]
-                                                                                  [ rdf:type owl:Restriction ;
-                                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                                    owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
-                                                                                    owl:onClass <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                                  ]
-                                                                                ) ;
-                                                             rdf:type owl:Class
-                                                           ] ,
                                                            [ rdf:type owl:Restriction ;
-                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                              owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000416>
                                                            ] ;
                                            rdfs:label "increase in atmospheric CO2 concentration"@en ;
@@ -3532,7 +3456,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                            rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/IncreaseOfQuality> ,
                                            [ owl:intersectionOf ( :Plant_Physical_Process
                                                                   [ rdf:type owl:Restriction ;
-                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                    owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                     owl:someValuesFrom <http://purl.obolibrary.org/obo/PATO_0000125>
                                                                   ]
                                                                 ) ;
@@ -3545,24 +3469,12 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
 ###  https://www.w3id.org/climoo/climoo-sdc2#Increase_in_Surface_CO2_Concentration
 :Increase_in_Surface_CO2_Concentration rdf:type owl:Class ;
                                        rdfs:subClassOf :Increase_of_Greenhouse_Gas_Concentration ,
-                                                       [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                                owl:someValuesFrom :ClimOO_0000402
-                                                                              ]
-                                                                              [ rdf:type owl:Restriction ;
-                                                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                                owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
-                                                                                owl:onClass <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                              ]
-                                                                            ) ;
-                                                         rdf:type owl:Class
-                                                       ] ,
                                                        [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                          owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000416>
                                                        ] ,
                                                        [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                          owl:someValuesFrom :Carbon_Dioxide
                                                        ] ;
                                        rdfs:label "increase in surface CO2 concentration"@en ;
@@ -3572,14 +3484,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
 ###  https://www.w3id.org/climoo/climoo-sdc2#Increase_in_Temperature
 :Increase_in_Temperature rdf:type owl:Class ;
                          rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/IncreaseOfQuality> ,
-                                         [ owl:intersectionOf ( :Change_in_Atmospheric_Temperature
-                                                                [ rdf:type owl:Restriction ;
-                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                                                  owl:someValuesFrom <http://purl.obolibrary.org/obo/PATO_0000146>
-                                                                ]
-                                                              ) ;
-                                           rdf:type owl:Class
-                                         ] ;
+                                         :Change_in_Atmospheric_Temperature ;
                          rdfs:label "increase in temperature"@en ;
                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -3589,7 +3494,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                      rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/IncreaseOfQuality> ,
                                      [ owl:intersectionOf ( :ClimOO_0000304
                                                             [ rdf:type owl:Restriction ;
-                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                               owl:someValuesFrom :Aridity
                                                             ]
                                                           ) ;
@@ -3604,7 +3509,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                                           rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/IncreaseOfQuality> ,
                                                           [ owl:intersectionOf ( :ClimOO_0000304
                                                                                  [ rdf:type owl:Restriction ;
-                                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                                    owl:someValuesFrom :Greenhouse_Gas
                                                                                  ]
                                                                                  [ rdf:type owl:Restriction ;
@@ -3615,7 +3520,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                                                             rdf:type owl:Class
                                                           ] ,
                                                           [ rdf:type owl:Restriction ;
-                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                             owl:someValuesFrom :ClimOO_0000355
                                                           ] ;
                                           rdfs:label "increase of greenhouse gas concentration"@en ;
@@ -3627,7 +3532,7 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                                   rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/IncreaseOfQuality> ,
                                                   [ owl:intersectionOf ( :ClimOO_0000320
                                                                          [ rdf:type owl:Restriction ;
-                                                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                            owl:someValuesFrom :Precipitation_Amount
                                                                          ]
                                                                        ) ;
@@ -3823,10 +3728,6 @@ revisions may specify axioms with respect to cryospheric and more generally hydr
                                     rdf:type owl:Class
                                   ] ,
                                   [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                           owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                         ]
-                                                         [ rdf:type owl:Restriction ;
                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                            owl:someValuesFrom :ClimOO_0000403
                                                          ]
@@ -4115,16 +4016,9 @@ We did not include this class for now."""@en ;
                                                              ) ;
                                           rdf:type owl:Class
                                         ] ,
-                                        [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                 owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                               ]
-                                                               [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                 owl:someValuesFrom :ClimOO_0000403
-                                                               ]
-                                                             ) ;
-                                          rdf:type owl:Class
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                          owl:someValuesFrom :ClimOO_0000403
                                         ] ;
                         rdfs:comment """ClimOO Ontology comment:
 We envision discussions with subject matter experts concerning adequacy of the characterization of ocean process as physical. Also, we envision discussions concerning hierarchy classification of this class with respect to that of \"hydrospheric physical process\"."""@en ;
@@ -4159,14 +4053,14 @@ We envision discussions with subject matter experts concerning adequacy of the c
 :Ocean_Water_Acidification rdf:type owl:Class ;
                            rdfs:subClassOf :Ocean_Physical_Process ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                              owl:someValuesFrom :ClimOO_0000415
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                              owl:someValuesFrom [ owl:intersectionOf ( :Water
                                                                                        [ rdf:type owl:Restriction ;
-                                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000177> ;
+                                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
                                                                                          owl:someValuesFrom :portion_of_ocean
                                                                                        ]
                                                                                      ) ;
@@ -4180,21 +4074,6 @@ We envision discussions with subject matter experts concerning adequacy of the c
 ###  https://www.w3id.org/climoo/climoo-sdc2#Oceanic_Change
 :Oceanic_Change rdf:type owl:Class ;
                 rdfs:subClassOf :Hydrospheric_Change ,
-                                [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom :ClimOO_0000403
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                         owl:someValuesFrom :Water
-                                                       ]
-                                                     ) ;
-                                  rdf:type owl:Class
-                                ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                   owl:someValuesFrom :portion_of_ocean
@@ -4317,6 +4196,10 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
                      rdfs:subClassOf :Plant_Physical_Process ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                       owl:someValuesFrom :ClimOO_0000403
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                        owl:someValuesFrom :Water
                                      ] ;
                      rdfs:label "plant transpiration"@en ;
@@ -4357,10 +4240,6 @@ For the current purposes of the ClimOO ontology suite, we imported only the firs
                                                       ]
                                                     ) ;
                                  rdf:type owl:Class
-                               ] ,
-                               [ rdf:type owl:Restriction ;
-                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                 owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
                                ] ,
                                [ rdf:type owl:Restriction ;
                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
@@ -4486,10 +4365,6 @@ https://w3id.org/sumso/repo"""@en ;
                      rdfs:subClassOf :Cryospheric_Physical_Process ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                       owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                     ] ,
-                                     [ rdf:type owl:Restriction ;
-                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                        owl:someValuesFrom :ClimOO_0000403
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -4536,10 +4411,6 @@ https://w3id.org/sumso/repo"""@en ;
                         rdfs:subClassOf :Hydrospheric_Physical_Process ,
                                         [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                 owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                               ]
-                                                               [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                                                  owl:someValuesFrom :ClimOO_0000403
                                                                ]
                                                                [ rdf:type owl:Restriction ;
@@ -4553,7 +4424,7 @@ https://w3id.org/sumso/repo"""@en ;
                                           owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                           owl:someValuesFrom :River
                                         ] ;
-                        rdfs:label "river physical process"@en ;
+                        rdfs:label "river hydrological physical process"@en ;
                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
@@ -4609,29 +4480,22 @@ These classes required further implementations."""@en ;
 ###  https://www.w3id.org/climoo/climoo-sdc2#Saltwater_Intrusion
 :Saltwater_Intrusion rdf:type owl:Class ;
                      rdfs:subClassOf :Hydrospheric_Physical_Process ,
-                                     [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                              owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                            ]
-                                                            [ rdf:type owl:Restriction ;
-                                                              owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                              owl:someValuesFrom :ClimOO_0000403
-                                                            ]
-                                                          ) ;
-                                       rdf:type owl:Class
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
+                                       owl:someValuesFrom :ClimOO_0000403
                                      ] ,
-                                     _:genid832 ;
+                                     _:genid768 ;
                      rdfs:label "saltwater intrusion"@en ;
                      <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
-_:genid832 rdf:type owl:Restriction ;
-            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+_:genid768 rdf:type owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
             owl:someValuesFrom :Water .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :Saltwater_Intrusion ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid832 ;
+   owl:annotatedTarget _:genid768 ;
    rdfs:comment "Implementations will specify this axiom concerning the type of water."@en
  ] .
 
@@ -4890,11 +4754,7 @@ we include axiomatization over the PATO solid quality class and implement axioma
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#Stomatal_Regulation
 :Stomatal_Regulation rdf:type owl:Class ;
-                     rdfs:subClassOf :Plant_Physical_Process ,
-                                     [ rdf:type owl:Restriction ;
-                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                       owl:someValuesFrom :Water
-                                     ] ;
+                     rdfs:subClassOf :Plant_Physical_Process ;
                      rdfs:label "stomatal regulation process"@en ;
                      <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -5044,30 +4904,7 @@ We did not included subclasses concerning glaciers as labelling appear misleadin
 
 ###  https://www.w3id.org/climoo/climoo-sdc2#Terrestrial_Water_Change
 :Terrestrial_Water_Change rdf:type owl:Class ;
-                          rdfs:subClassOf :Hydrospheric_Change ,
-                                          [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                                                 ]
-                                                                 [ rdf:type owl:Restriction ;
-                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                   owl:someValuesFrom :ClimOO_0000403
-                                                                 ]
-                                                                 [ rdf:type owl:Restriction ;
-                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                                                   owl:someValuesFrom :Water
-                                                                 ]
-                                                               ) ;
-                                            rdf:type owl:Class
-                                          ] ,
-                                          [ rdf:type owl:Restriction ;
-                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                            owl:someValuesFrom :Water
-                                          ] ,
-                                          [ rdf:type owl:Restriction ;
-                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                            owl:someValuesFrom :Water_Availability
-                                          ] ;
+                          rdfs:subClassOf :Hydrospheric_Change ;
                           rdfs:label "terrestrial water change"@en ;
                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
@@ -5201,9 +5038,13 @@ http://www.semanticweb.org/Davarpanah-Babaie/ontologies/2021/9/ClimateOnSDG1267#
 ###  https://www.w3id.org/climoo/climoo-sdc2#Water
 :Water rdf:type owl:Class ;
        rdfs:subClassOf :Hydrologic_Material_Entity ,
-                       [ rdf:type owl:Restriction ;
-                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
-                         owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
+                       [ owl:intersectionOf ( <https://w3id.org/pmd/co/PMD_0000001>
+                                              [ rdf:type owl:Restriction ;
+                                                owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
+                                                owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
+                                              ]
+                                            ) ;
+                         rdf:type owl:Class
                        ] ,
                        [ rdf:type owl:Restriction ;
                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
@@ -5253,14 +5094,10 @@ we forsee discussions with subject matter experts to implement this representati
                     rdfs:subClassOf :ClimOO_0000304 ,
                                     [ rdf:type owl:Restriction ;
                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
-                                      owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                                    ] ,
-                                    [ rdf:type owl:Restriction ;
-                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
                                       owl:someValuesFrom :ClimOO_0000403
                                     ] ,
                                     [ rdf:type owl:Restriction ;
-                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                       owl:someValuesFrom :Water
                                     ] ;
                     rdfs:comment """ClimOO Ontology comment:
@@ -5426,14 +5263,6 @@ http://purl.obolibrary.org/obo/ENVO_01000267""" ;
                                                                     ]
                                                ]
                                              )
-                               ] ,
-                               [ rdf:type owl:Restriction ;
-                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
-                                 owl:someValuesFrom <http://purl.obolibrary.org/obo/CHEBI_25805>
-                               ] ,
-                               [ rdf:type owl:Restriction ;
-                                 owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
-                                 owl:someValuesFrom :ClimOO_0000403
                                ] ;
                <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "portion of water"@en ;
                rdfs:comment """ClimOO Ontology comment:

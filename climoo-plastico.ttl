@@ -786,7 +786,7 @@ We envision implementing such definitions in accordance with regulation revision
 :ClimOO_0000137 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000266 ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_01000944>
                                 ] ;
                 rdfs:label "microplastic pollution process"@en ;
