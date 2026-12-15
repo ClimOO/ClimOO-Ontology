@@ -223,6 +223,30 @@ We aligned CCO and IAO classes according to SuMSO model."""@en .
                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000615
+<https://w3id.org/climoo/climoo-plastico#ClimOO_0000615> rdf:type owl:Class ;
+                                                         rdfs:subClassOf :ClimOO_0000371 ,
+                                                                         [ owl:intersectionOf ( :ClimOO_0000145
+                                                                                                [ rdf:type owl:Restriction ;
+                                                                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
+                                                                                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000616>
+                                                                                                ]
+                                                                                              ) ;
+                                                                           rdf:type owl:Class
+                                                                         ] ;
+                                                         rdfs:label "piece of compostable polymer-based material"@en ;
+                                                         <http://www.w3.org/2004/02/skos/core#definition> "A piece of biodegradable polymer-based material that is primarily made of compostable polymer-based material."@en ;
+                                                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000616
+<https://w3id.org/climoo/climoo-plastico#ClimOO_0000616> rdf:type owl:Class ;
+                                                         rdfs:subClassOf :ClimOO_0000364 ;
+                                                         rdfs:label "portion of compostable polymer-based material"@en ;
+                                                         <http://www.w3.org/2004/02/skos/core#definition> "A portion of biodegradable polymer-based material that is composed of polymer molecules that bear a disposition to be degraded during a plastic composting process (compostability)."@en ;
+                                                         <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
 ###  https://w3id.org/pmd/co/PMD_0000888
 <https://w3id.org/pmd/co/PMD_0000888> owl:equivalentClass :ClimOO_0000246 ;
                                       rdfs:comment """ClimOO Ontology comment:
@@ -979,7 +1003,6 @@ We envision implementing such definitions in accordance with regulation revision
                                   rdf:type owl:Class
                                 ] ;
                 rdfs:label "piece of compostable synthetic plastic"@en ;
-                <http://www.w3.org/2004/02/skos/core#comment> "We currently did not include a general class for pieces of compostable polymer-based materials or plastics. Implementations can follow as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A piece of synthetic biodegradable plastic that is primarily made of compostable plastic."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
@@ -3999,7 +4022,8 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
 
 ###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000366
 :ClimOO_0000366 rdf:type owl:Class ;
-                rdfs:subClassOf :ClimOO_0000365 ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000616> ,
+                                :ClimOO_0000365 ;
                 rdfs:label "portion of synthetic compostable polymer-based material"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of synthetic biodegradable polymer-based material that is composed of polymer molecules that bear a disposition to be degraded during a plastic composting process (compostability)."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -4077,12 +4101,15 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
 ###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000373
 :ClimOO_0000373 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000372 ,
-                                [ rdf:type owl:Restriction ;
-                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
-                                  owl:someValuesFrom :ClimOO_0000366
+                                [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000615>
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
+                                                         owl:someValuesFrom :ClimOO_0000366
+                                                       ]
+                                                     ) ;
+                                  rdf:type owl:Class
                                 ] ;
                 rdfs:label "piece of compostable synthetic polymer-based material"@en ;
-                <http://www.w3.org/2004/02/skos/core#comment> "We currently did not include a general class for pieces of compostable polymer-based materials or plastics. Implementations can follow as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A piece of synthetic polymer-based material that is primarily made of compostable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
