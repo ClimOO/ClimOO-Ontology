@@ -1003,7 +1003,6 @@ We envision implementing such definitions in accordance with regulation revision
                                   rdf:type owl:Class
                                 ] ;
                 rdfs:label "piece of compostable synthetic plastic"@en ;
-                <http://www.w3.org/2004/02/skos/core#comment> "We currently did not include a general class for pieces of compostable polymer-based materials or plastics. Implementations can follow as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A piece of synthetic biodegradable plastic that is primarily made of compostable plastic."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
@@ -4111,7 +4110,6 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                                   rdf:type owl:Class
                                 ] ;
                 rdfs:label "piece of compostable synthetic polymer-based material"@en ;
-                <http://www.w3.org/2004/02/skos/core#comment> "We currently did not include a general class for pieces of compostable polymer-based materials or plastics. Implementations can follow as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A piece of synthetic polymer-based material that is primarily made of compostable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
