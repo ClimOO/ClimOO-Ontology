@@ -1,12 +1,12 @@
-@prefix : <https://www.w3id.org/climoo/climoo-piccomela#> .
+@prefix : <https://w3id.org/climoo/climoo-piccomela#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://www.w3id.org/climoo/climoo-piccomela#> .
+@base <https://w3id.org/climoo/climoo-piccomela#> .
 
-<https://www.w3id.org/climoo/climoo-piccomela> rdf:type owl:Ontology ;
+<https://w3id.org/climoo/climoo-piccomela> rdf:type owl:Ontology ;
                                                 owl:versionIRI :piccomela-v1.0.0 ;
                                                 owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/cco-imports.ttl> ,
                                                             <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/chebi-imports.ttl> ,
@@ -26,13 +26,13 @@
                                                                 "V1.0.0."@en ;
                                                 <http://www.w3.org/2004/02/skos/core#note> """Repository: https://www.w3id.org/climoo/repo
 Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
-                                                                                           "The most recent version of this file is available on GitHub at the following link: https://www.w3id.org/climoo/climoo-piccomela."@en .
+                                                                                           "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-piccomela."@en .
 
 #################################################################
 #    Object Properties
 #################################################################
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000076
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000076
 :ClimOO_0000076 rdf:type owl:ObjectProperty ;
                 rdfs:subPropertyOf <http://purl.obolibrary.org/obo/BFO_0000175> ;
                 owl:inverseOf :ClimOO_0000077 ;
@@ -88,14 +88,14 @@ We extend the domain and range of this object property to “system environment�
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000077
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000077
 :ClimOO_0000077 rdf:type owl:ObjectProperty ;
                 rdfs:subPropertyOf <http://purl.obolibrary.org/obo/BFO_0000174> ;
                 rdfs:domain _:genid9 ;
                 rdfs:range _:genid13 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "has subsystem at some time"@en ;
                 rdfs:label "is a supersystem of at some time"@en ;
-                rdfs:seeAlso "See comments to the inverse property \" is a subsystem of at some time\". https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000076"@en ;
+                rdfs:seeAlso "See comments to the inverse property \" is a subsystem of at some time\". https://w3id.org/climoo/climoo-piccomela#ClimOO_0000076"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition> "a is a supersystem of b at some time t = Def b is a subsystem of a at some time t"@en .
 
@@ -126,7 +126,7 @@ We extend the domain and range of this object property to “system environment�
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000365
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000365
 :ClimOO_0000365 rdf:type owl:ObjectProperty ;
                 rdfs:subPropertyOf <http://purl.obolibrary.org/obo/BFO_0000137> ,
                                    :ClimOO_0000076 ;
@@ -148,7 +148,7 @@ We extend the domain and range of this object property to “system environment�
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition> "b is a subsystem of a at all times = Def for all times t ((a is a system) & (b is a system) & (b proper continuant part of a at t))."@en .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000366
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000366
 :ClimOO_0000366 rdf:type owl:ObjectProperty ;
                 rdfs:subPropertyOf <http://purl.obolibrary.org/obo/BFO_0000111> ,
                                    :ClimOO_0000077 ;
@@ -195,7 +195,7 @@ This class should be axiomatized towards the “portion of cellulose” and “c
 ###  http://opendata.inrae.fr/PO2/Ontology/TransformON/c_rp3BUD
 <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_rp3BUD> rdfs:comment """ClimOO Ontology comment:
 A more general class covering tubes for other uses, such as pheromone and fertilizer distribution, may be needed to expand the model.
-See, for instance, https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000565 and https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000564"""@en .
+See, for instance, https://w3id.org/climoo/climoo-piccomela#ClimOO_0000565 and https://w3id.org/climoo/climoo-piccomela#ClimOO_0000564"""@en .
 
 
 ###  http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC
@@ -632,7 +632,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000004
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000004
 :ClimOO_0000004 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000028
                                                            [ rdf:type owl:Restriction ;
@@ -652,7 +652,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000008
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000008
 :ClimOO_0000008 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000028
                                                            [ rdf:type owl:Restriction ;
@@ -679,7 +679,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000012
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000012
 :ClimOO_0000012 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000031>
                                                            [ rdf:type owl:Restriction ;
@@ -695,7 +695,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000016
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000016
 :ClimOO_0000016 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000032> ,
                                 [ rdf:type owl:Restriction ;
@@ -707,7 +707,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000020
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000020
 :ClimOO_0000020 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000026>
                                                            [ rdf:type owl:Restriction ;
@@ -735,7 +735,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000024
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000024
 :ClimOO_0000024 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000012> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000012>
@@ -760,7 +760,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000028
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000028
 :ClimOO_0000028 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000028>
                                                            [ rdf:type owl:Restriction ;
@@ -788,7 +788,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000032
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000032
 :ClimOO_0000032 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000020
                                                            [ rdf:type owl:Restriction ;
@@ -808,7 +808,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000036
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000036
 :ClimOO_0000036 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000023>
                                                            [ rdf:type owl:Restriction ;
@@ -833,7 +833,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000040
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000040
 :ClimOO_0000040 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000022> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000022>
@@ -864,7 +864,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000044
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000044
 :ClimOO_0000044 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000021> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000021>
@@ -894,7 +894,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000048
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000048
 :ClimOO_0000048 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000020> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000020>
@@ -930,7 +930,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000052
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000052
 :ClimOO_0000052 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000010>
                                                        [ rdf:type owl:Restriction ;
@@ -953,7 +953,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000060
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000060
 :ClimOO_0000060 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000030>
                                                            [ rdf:type owl:Restriction ;
@@ -981,7 +981,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000064
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000064
 :ClimOO_0000064 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000016>
                                                            [ rdf:type owl:Restriction ;
@@ -1008,7 +1008,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000096
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000096
 :ClimOO_0000096 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
@@ -1036,7 +1036,7 @@ FAO. 2021. Assessment of agricultural plastics and their sustainability. A call 
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000364
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000364
 :ClimOO_0000364 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000015> ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000015>
@@ -1094,7 +1094,7 @@ _:genid267 rdf:type owl:Restriction ;
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000367
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000367
 :ClimOO_0000367 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000373
                                                            [ rdf:type owl:Restriction ;
@@ -1114,7 +1114,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000368
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000368
 :ClimOO_0000368 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000373
                                                            [ rdf:type owl:Restriction ;
@@ -1141,7 +1141,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000369
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000369
 :ClimOO_0000369 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000012
                                                            [ rdf:type owl:Restriction ;
@@ -1157,7 +1157,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000370
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000370
 :ClimOO_0000370 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000016 ;
                 rdfs:label "apple farming system spatial region"@en ;
@@ -1165,7 +1165,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000371
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000371
 :ClimOO_0000371 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000020
                                                            [ rdf:type owl:Restriction ;
@@ -1193,7 +1193,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000372
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000372
 :ClimOO_0000372 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000024 ,
                                 [ owl:intersectionOf ( :ClimOO_0000024
@@ -1218,7 +1218,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000373
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000373
 :ClimOO_0000373 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000028
                                                            [ rdf:type owl:Restriction ;
@@ -1245,7 +1245,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000374
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000374
 :ClimOO_0000374 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000371
                                                            [ rdf:type owl:Restriction ;
@@ -1265,7 +1265,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000375
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000375
 :ClimOO_0000375 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000036
                                                            [ rdf:type owl:Restriction ;
@@ -1286,7 +1286,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000376
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000376
 :ClimOO_0000376 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000040 ,
                                 [ owl:intersectionOf ( :ClimOO_0000040
@@ -1317,7 +1317,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000377
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000377
 :ClimOO_0000377 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000044 ,
                                 [ owl:intersectionOf ( :ClimOO_0000044
@@ -1347,7 +1347,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000378
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000378
 :ClimOO_0000378 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( :ClimOO_0000048
                                                        [ rdf:type owl:Restriction ;
@@ -1382,7 +1382,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000379
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000379
 :ClimOO_0000379 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000052 ,
                                 [ owl:intersectionOf ( :ClimOO_0000052
@@ -1398,7 +1398,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000380
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000380
 :ClimOO_0000380 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000364 ,
                                 [ owl:intersectionOf ( :ClimOO_0000364
@@ -1440,7 +1440,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000381
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000381
 :ClimOO_0000381 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000387
                                                            [ rdf:type owl:Restriction ;
@@ -1460,7 +1460,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000382
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000382
 :ClimOO_0000382 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000387
                                                            [ rdf:type owl:Restriction ;
@@ -1487,7 +1487,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000383
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000383
 :ClimOO_0000383 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000369
                                                            [ rdf:type owl:Restriction ;
@@ -1503,7 +1503,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000384
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000384
 :ClimOO_0000384 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000370 ;
                 rdfs:label "apple orchard system spatial region"@en ;
@@ -1511,7 +1511,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000385
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000385
 :ClimOO_0000385 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000371
                                                            [ rdf:type owl:Restriction ;
@@ -1539,7 +1539,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000386
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000386
 :ClimOO_0000386 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000372 ,
                                 [ owl:intersectionOf ( :ClimOO_0000372
@@ -1563,7 +1563,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000387
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000387
 :ClimOO_0000387 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000373
                                                            [ rdf:type owl:Restriction ;
@@ -1590,7 +1590,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000388
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000388
 :ClimOO_0000388 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000385
                                                            [ rdf:type owl:Restriction ;
@@ -1610,7 +1610,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000389
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000389
 :ClimOO_0000389 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000375
                                                            [ rdf:type owl:Restriction ;
@@ -1631,7 +1631,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000390
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000390
 :ClimOO_0000390 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000376 ,
                                 [ owl:intersectionOf ( :ClimOO_0000376
@@ -1662,7 +1662,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000391
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000391
 :ClimOO_0000391 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000377 ,
                                 [ owl:intersectionOf ( :ClimOO_0000377
@@ -1692,7 +1692,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000392
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000392
 :ClimOO_0000392 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( :ClimOO_0000378
                                                        [ rdf:type owl:Restriction ;
@@ -1727,7 +1727,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000393
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000393
 :ClimOO_0000393 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000379 ,
                                 [ owl:intersectionOf ( :ClimOO_0000379
@@ -1743,7 +1743,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000394
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000394
 :ClimOO_0000394 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000380 ,
                                 [ owl:intersectionOf ( :ClimOO_0000380
@@ -1785,7 +1785,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000399
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000399
 :ClimOO_0000399 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://www.w3id.org/sco#SCO_0000016>
                                                            [ rdf:type owl:Restriction ;
@@ -1812,7 +1812,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000400
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000400
 :ClimOO_0000400 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000064
                                                            [ rdf:type owl:Restriction ;
@@ -1839,7 +1839,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000401
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000401
 :ClimOO_0000401 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000060
                                                            [ rdf:type owl:Restriction ;
@@ -1867,7 +1867,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000402
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000402
 :ClimOO_0000402 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000399
                                                            [ rdf:type owl:Restriction ;
@@ -1894,7 +1894,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000403
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000403
 :ClimOO_0000403 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000400
                                                            [ rdf:type owl:Restriction ;
@@ -1921,7 +1921,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000404
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000404
 :ClimOO_0000404 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000401
                                                            [ rdf:type owl:Restriction ;
@@ -1948,7 +1948,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An apple farming system stakeholder perspective that is bearered by an apple orchard system stakeholder."@en .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000405
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000405
 :ClimOO_0000405 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000402
                                                            [ rdf:type owl:Restriction ;
@@ -1974,7 +1974,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An apple farming system environment component perspective that is bearered by an apple orchard system environment component."@en .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000432
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000432
 :ClimOO_0000432 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Plant_Physical_Process> ,
                                 [ rdf:type owl:Restriction ;
@@ -1987,7 +1987,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000468
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000468
 :ClimOO_0000468 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000201> ;
                 rdfs:label "agriplastic recycling process"@en ;
@@ -1995,7 +1995,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000469
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000469
 :ClimOO_0000469 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000096 ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000371> ;
@@ -2004,7 +2004,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000470
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000470
 :ClimOO_0000470 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000615> ,
                                 :ClimOO_0000469 ;
@@ -2013,7 +2013,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000471
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000471
 :ClimOO_0000471 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "recycled agriplastic object"@en ;
@@ -2021,7 +2021,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000472
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000472
 :ClimOO_0000472 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "recyclable agriplastic object"@en ;
@@ -2029,7 +2029,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000473
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000473
 :ClimOO_0000473 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000470 ,
                                 :ClimOO_0000474 ,
@@ -2039,7 +2039,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000474
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000474
 :ClimOO_0000474 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000469 ,
                                 :ClimOO_0000475 ,
@@ -2049,7 +2049,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000475
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000475
 :ClimOO_0000475 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000096 ;
                 rdfs:label "synthetic agriplastic object"@en ;
@@ -2057,7 +2057,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000476
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000476
 :ClimOO_0000476 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
                 rdfs:comment "We currently exclude usages different for those for agriculture. An agriplastic object can be used in an agricultural system for purposes different from those." ;
@@ -2066,7 +2066,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000477
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000477
 :ClimOO_0000477 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000284> ;
                 rdfs:label "planned agriplastic transportation process in agriculture"@en ;
@@ -2074,7 +2074,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000478
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000478
 :ClimOO_0000478 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000279> ;
                 rdfs:label "agriplastic disposal process"@en ;
@@ -2082,7 +2082,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000479
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000479
 :ClimOO_0000479 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000266> ;
                 rdfs:label "plastic pollution in agriculture"@en ;
@@ -2090,7 +2090,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000480
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000480
 :ClimOO_0000480 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000511 ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230> ;
@@ -2099,7 +2099,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000481
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000481
 :ClimOO_0000481 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000180> ;
                 rdfs:label "agriplastic biodegradation"@en ;
@@ -2107,7 +2107,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000482
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000482
 :ClimOO_0000482 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000269> ;
                 rdfs:label "agriplastic degradation"@en ;
@@ -2115,7 +2115,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000483
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000483
 :ClimOO_0000483 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000273> ;
                 rdfs:label "agriplastic fragmentation"@en ;
@@ -2123,7 +2123,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000484
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000484
 :ClimOO_0000484 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000482 ;
                 rdfs:label "agriplastic degradation in agriculture"@en ;
@@ -2131,7 +2131,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000485
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000485
 :ClimOO_0000485 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000483 ;
                 rdfs:label "agriplastic fragmentation in agriculture"@en ;
@@ -2139,7 +2139,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000486
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000486
 :ClimOO_0000486 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000271> ;
                 rdfs:label "agriplastic biomineralization"@en ;
@@ -2147,7 +2147,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000487
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000487
 :ClimOO_0000487 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000486 ;
                 rdfs:label "agriplastic biomineralization in agriculture"@en ;
@@ -2155,7 +2155,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000488
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000488
 :ClimOO_0000488 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000412> ,
                                 [ rdf:type owl:Restriction ;
@@ -2178,7 +2178,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000489
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000489
 :ClimOO_0000489 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000432 ;
                 rdfs:label "process of weed and crop competition in agriculture"@en ;
@@ -2186,7 +2186,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000490
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000490
 :ClimOO_0000490 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
                                 [ rdf:type owl:Restriction ;
@@ -2206,7 +2206,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000491
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000491
 :ClimOO_0000491 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401> ,
                                 [ rdf:type owl:Restriction ;
@@ -2223,7 +2223,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000492
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000492
 :ClimOO_0000492 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
                 rdfs:label "biofilm formation process on agricultural soil plastic debris"@en ;
@@ -2231,7 +2231,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000493
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000493
 :ClimOO_0000493 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000441> ;
                 rdfs:label "plastic debris-driven alteration process of agricultural soil microbe metabolism"@en ;
@@ -2239,7 +2239,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000494
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000494
 :ClimOO_0000494 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000460> ;
                 rdfs:label "animal inhalation of agriplastic debris aerosol in agriculture"@en ;
@@ -2247,7 +2247,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000495
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000495
 :ClimOO_0000495 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000461> ;
                 rdfs:label "human inhalation of agriplastic debris aerosol in agriculture"@en ;
@@ -2255,7 +2255,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000496
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000496
 :ClimOO_0000496 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000459> ;
                 rdfs:label "animal ingestion of agriplastic debris in agriculture"@en ;
@@ -2263,7 +2263,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000497
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000497
 :ClimOO_0000497 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000462> ;
                 rdfs:label "human ingestion of agriplastic debris in agriculture"@en ;
@@ -2271,7 +2271,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000498
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000498
 :ClimOO_0000498 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ;
                 rdfs:label "release process of GHG emission in agriculture"@en ;
@@ -2279,7 +2279,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000499
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000499
 :ClimOO_0000499 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000448> ;
                 rdfs:label "release process of GHG emissions from plastic degradation in agriculture"@en ;
@@ -2287,7 +2287,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000500
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000500
 :ClimOO_0000500 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000449> ;
                 rdfs:label "release process of CO2 emissions from plastic degradation in agriculture"@en ;
@@ -2295,7 +2295,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000501
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000501
 :ClimOO_0000501 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000450> ;
                 rdfs:label "release process of non-CO2 emissions from plastic degradation in agriculture"@en ;
@@ -2303,7 +2303,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000502
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000502
 :ClimOO_0000502 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000451> ;
                 rdfs:label "release process of GHG emissions from agriplastic debris degradation"@en ;
@@ -2311,7 +2311,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000503
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000503
 :ClimOO_0000503 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000502 ;
                 rdfs:label "release process of CO2 emissions from agriplastic debris degradation"@en ;
@@ -2319,7 +2319,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000504
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000504
 :ClimOO_0000504 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000502 ;
                 rdfs:label "release process of non-CO2 emissions from agriplastic debris degradation"@en ;
@@ -2327,7 +2327,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000505
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000505
 :ClimOO_0000505 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000502 ;
                 rdfs:label "release process of GHG emissions from agriplastic debris degradation in agriculture"@en ;
@@ -2335,7 +2335,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000506
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000506
 :ClimOO_0000506 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000503 ;
                 rdfs:label "release process of CO2 emissions from agriplastic debris degradation in agriculture"@en ;
@@ -2343,7 +2343,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000507
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000507
 :ClimOO_0000507 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000504 ;
                 rdfs:label "release process of non-CO2 emissions from agriplastic debris degradation in agriculture"@en ;
@@ -2351,7 +2351,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000508
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000508
 :ClimOO_0000508 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000505 ;
                 rdfs:label "release process of GHG emissions from agriplastic debris degradation in agricultural soil"@en ;
@@ -2359,7 +2359,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000509
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000509
 :ClimOO_0000509 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000506 ;
                 rdfs:label "release process of CO2 emissions from agriplastic debris degradation in agricultural soil"@en ;
@@ -2367,7 +2367,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000510
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000510
 :ClimOO_0000510 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000507 ;
                 rdfs:label "release process of non-CO2 emissions from agriplastic debris degradation in agricultural soil"@en ;
@@ -2375,7 +2375,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000511
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000511
 :ClimOO_0000511 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163> ;
                 rdfs:label "agriplastic debris particle"@en ;
@@ -2383,7 +2383,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000512
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000512
 :ClimOO_0000512 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -2400,7 +2400,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000513
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000513
 :ClimOO_0000513 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "apple farming process"@en ;
@@ -2408,7 +2408,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000514
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000514
 :ClimOO_0000514 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <https://w3id.org/sumso#SuMSO_0000069>
                                                            [ rdf:type owl:Restriction ;
@@ -2429,7 +2429,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000515
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000515
 :ClimOO_0000515 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000024> ,
                                 [ rdf:type owl:Class ;
@@ -2467,7 +2467,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000516
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000516
 :ClimOO_0000516 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000515 ,
                                 [ rdf:type owl:Restriction ;
@@ -2487,7 +2487,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000517
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000517
 :ClimOO_0000517 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0000001> ,
                                 [ rdf:type owl:Restriction ;
@@ -2503,7 +2503,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000518
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000518
 :ClimOO_0000518 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000517 ,
                                 [ rdf:type owl:Restriction ;
@@ -2519,7 +2519,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000519
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000519
 :ClimOO_0000519 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000520 ;
                 rdfs:comment "cutting grass among tree; Unkrautmanagement; different techniques and machines are employed."@en ;
@@ -2528,7 +2528,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000520
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000520
 :ClimOO_0000520 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "mowing in agriculture"@en ;
@@ -2537,7 +2537,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000521
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000521
 :ClimOO_0000521 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_YjqYhO> ,
                                 [ rdf:type owl:Restriction ;
@@ -2562,7 +2562,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000522
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000522
 :ClimOO_0000522 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 rdfs:label "apple storing in agriculture"@en ;
@@ -2570,7 +2570,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000523
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000523
 :ClimOO_0000523 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/GO_0008150> ;
                 rdfs:comment " We recreated this class on the basis of the corresponding GO class. GO axiomatizes the upper-level class “growth” with respect to the class “biological phase”, which presents axioms beyond the purposes of ClimOO. We envision discussions with subject matter experts. This class may be deprecated in favor of a more general class implemented in GO after discussions. We subsume this class under the BFO:process class, which is the direct upper-level class of the corresponding GO class."@en ;
@@ -2581,7 +2581,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000524
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000524
 :ClimOO_0000524 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Plant_Growth> ;
                 rdfs:comment "From an agricultural point of view, this phase corresponds to the first 3 years when farmers wait to harvest the apple tree."@en ;
@@ -2590,7 +2590,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000525
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000525
 :ClimOO_0000525 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 rdfs:comment "From an agricultural point of view, production covers the steps from tree planting to apple harvesting and preparation for the market, and possibly fruit selling, according to the context."@en ;
@@ -2599,7 +2599,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000526
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000526
 :ClimOO_0000526 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000523 ;
                 rdfs:comment "From an agricultural point of view, this phase includes fruit growing, tree preparation, and plant and fruit supervision."@en ;
@@ -2608,7 +2608,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000527
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000527
 :ClimOO_0000527 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 rdfs:label "apple tree planting process in orchard"@en ;
@@ -2617,7 +2617,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000528
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000528
 :ClimOO_0000528 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "apple harvest; apple harvesting"@en ;
@@ -2627,7 +2627,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000529
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000529
 :ClimOO_0000529 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 rdfs:label "apple tree binding process in orchard"@en ;
@@ -2635,7 +2635,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000530
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000530
 :ClimOO_0000530 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "apple tree pruning"@en ;
@@ -2645,7 +2645,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000531
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000531
 :ClimOO_0000531 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000513 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "apple tree fertilization; fertilizer application to apple tree in orchard"@en ;
@@ -2655,7 +2655,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000532
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000532
 :ClimOO_0000532 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/CalendarYear> ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "year of the tree"@en ;
@@ -2664,7 +2664,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000533
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000533
 :ClimOO_0000533 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/CalendarYear> ;
                 rdfs:label "year of tree plantation"@en ;
@@ -2672,7 +2672,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000534
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000534
 :ClimOO_0000534 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000540 ;
                 rdfs:label "agriplastic usage process for extending apple tree seasonality in agriculture"@en ;
@@ -2680,7 +2680,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000535
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000535
 :ClimOO_0000535 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000540 ;
                 rdfs:label "agriplastic usage process for apple tree protection"@en ;
@@ -2688,7 +2688,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000536
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000536
 :ClimOO_0000536 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000540 ;
                 rdfs:label "agriplastic usage process to reduce water demand in apple production"@en ;
@@ -2696,7 +2696,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000537
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000537
 :ClimOO_0000537 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000540 ;
                 rdfs:label "agriplastic usage process in apple tree growth and management"@en ;
@@ -2704,7 +2704,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000538
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000538
 :ClimOO_0000538 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000539 ;
                 rdfs:label "usage process of agriplastics in agriculture"@en ;
@@ -2712,7 +2712,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000539
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000539
 :ClimOO_0000539 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
                 rdfs:label "usage process of agriplastics"@en ;
@@ -2720,7 +2720,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000540
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000540
 :ClimOO_0000540 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000539 ;
                 rdfs:label "usage process of agriplastics in apple orchard"@en ;
@@ -2728,7 +2728,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000541
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000541
 :ClimOO_0000541 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/COB_0000035> ;
                 rdfs:label "process of reducing agriplastic usage in agriculture"@en ;
@@ -2736,7 +2736,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000542
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000542
 :ClimOO_0000542 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000467> ;
                 rdfs:label "process of reducing plastic pollution in agriculture"@en ;
@@ -2744,7 +2744,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000543
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000543
 :ClimOO_0000543 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000542 ;
                 rdfs:label "process of reducing agriplastic pollution in agriculture"@en ;
@@ -2752,7 +2752,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000544
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000544
 :ClimOO_0000544 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000543 ;
                 rdfs:label "process of reducing agriplastic pollution in apple orchard"@en ;
@@ -2760,7 +2760,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000545
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000545
 :ClimOO_0000545 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000479 ;
                 rdfs:label "plastic pollution in apple orchard"@en ;
@@ -2768,7 +2768,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000546
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000546
 :ClimOO_0000546 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000545 ;
                 rdfs:label "plastic pollution in soils of apple orchard"@en ;
@@ -2776,7 +2776,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000547
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000547
 :ClimOO_0000547 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000440> ;
                 rdfs:comment "e.g pH, porosity, soil bulk, soil structure, soil enzyme activity, soil water, microbial population, composition, and diversity."@en ;
@@ -2785,7 +2785,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000548
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000548
 :ClimOO_0000548 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
                 rdfs:label "biofilm formation process on agridebris particle in agricultural soils"@en ;
@@ -2793,7 +2793,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000549
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000549
 :ClimOO_0000549 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000202> ;
                 rdfs:label "release process of agriplastic debris-carried pollutants in orchards"@en ;
@@ -2801,7 +2801,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000550
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000550
 :ClimOO_0000550 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000421> ;
                 rdfs:comment "Microplastic particles can derive from agriplastics or other plastic sources."@en ;
@@ -2810,7 +2810,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000551
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000551
 :ClimOO_0000551 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
                 rdfs:label "plastic debris-driven alteration process of apple tree growth in orchard"@en ;
@@ -2818,7 +2818,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000552
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000552
 :ClimOO_0000552 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
                 rdfs:label "aeration agricultural soil pore obstruction process by agripastic debris"@en ;
@@ -2826,7 +2826,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000553
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000553
 :ClimOO_0000553 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "agricultural soil nutrient cycling impediment process"@en ;
@@ -2834,7 +2834,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000554
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000554
 :ClimOO_0000554 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "animal entrapment with agriplastics in apple orchards"@en ;
@@ -2843,7 +2843,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000555
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000555
 :ClimOO_0000555 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic film"@en ;
@@ -2851,7 +2851,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000556
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000556
 :ClimOO_0000556 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000555 ,
                                 [ rdf:type owl:Restriction ;
@@ -2863,7 +2863,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000557
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000557
 :ClimOO_0000557 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:comment "Apple orchard: Spindle training system(practice); the system includes the use of binding objects to guide tree growth; a part of the step is plastic binding (other steps: cutting the tree)."@en ;
@@ -2872,7 +2872,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000558
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000558
 :ClimOO_0000558 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:comment "Details of different types of compositions, properties, and characteristics can be added as needed."@en ;
@@ -2882,7 +2882,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000559
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000559
 :ClimOO_0000559 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000558 ,
                                 :ClimOO_0000588 ;
@@ -2892,7 +2892,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000560
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000560
 :ClimOO_0000560 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000558 ;
                 rdfs:comment "The net is applicable to all trees of an orchard or to a single one."@en ;
@@ -2901,7 +2901,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000561
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000561
 :ClimOO_0000561 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000558 ,
                                 [ rdf:type owl:Restriction ;
@@ -2914,7 +2914,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000562
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000562
 :ClimOO_0000562 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_rp3BUD> ,
                                 :ClimOO_0000587 ;
@@ -2925,7 +2925,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000563
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000563
 :ClimOO_0000563 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_rp3BUD> ,
                                 :ClimOO_0000587 ;
@@ -2935,7 +2935,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000564
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000564
 :ClimOO_0000564 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic tube for pheromone distribution"@en ;
@@ -2943,7 +2943,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000565
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000565
 :ClimOO_0000565 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "fertilizer agriplastic tube"@en ;
@@ -2951,7 +2951,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000566
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000566
 :ClimOO_0000566 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 <http://purl.org/dc/terms/source> "https://doi.org/10.4060/cb7856en; https://naturalresources.extension.iastate.edu/post/tree-cages-tree-shelters-very-quick-overview-pros-and-cons; https://assets.publishing.service.gov.uk/media/5ef9b9ded3bf7f76970eed47/Tree_shelters_guide.pdf" ;
@@ -2961,7 +2961,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000567
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000567
 :ClimOO_0000567 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 <http://purl.org/dc/terms/source> "https://doi.org/10.4060/cb7856en; https://naturalresources.extension.iastate.edu/post/tree-cages-tree-shelters-very-quick-overview-pros-and-cons; https://assets.publishing.service.gov.uk/media/5ef9b9ded3bf7f76970eed47/Tree_shelters_guide.pdf" ;
@@ -2971,7 +2971,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000568
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000568
 :ClimOO_0000568 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000569 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "plastic box for fertilizer"@en ;
@@ -2980,7 +2980,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000569
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000569
 :ClimOO_0000569 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_bRBXz9> ,
                                 :ClimOO_0000475 ;
@@ -2989,7 +2989,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000570
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000570
 :ClimOO_0000570 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000030> ,
                                 [ rdf:type owl:Class ;
@@ -3015,7 +3015,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000571
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000571
 :ClimOO_0000571 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000570 ;
                 rdfs:label "apple packaging object"@en ;
@@ -3023,7 +3023,7 @@ _:genid267 rdf:type owl:Restriction ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000572
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000572
 :ClimOO_0000572 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ,
                                 [ rdf:type owl:Restriction ;
@@ -3047,7 +3047,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000573
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000573
 :ClimOO_0000573 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0020000> ,
                                 [ rdf:type owl:Restriction ;
@@ -3059,7 +3059,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000574
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000574
 :ClimOO_0000574 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/InformationContentEntity> ;
                 rdfs:label "agriplastic product price"@en ;
@@ -3068,7 +3068,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000575
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000575
 :ClimOO_0000575 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000574 ;
                 rdfs:label "standardized agriplastic product price - LRC"@en ;
@@ -3078,7 +3078,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://www.w3id.org/sco#SCO_0000039> <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000576
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000576
 :ClimOO_0000576 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000202> ;
                 rdfs:label "agriplastic product lifespan"@en ;
@@ -3086,7 +3086,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000577
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000577
 :ClimOO_0000577 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000182> ;
                 rdfs:label "agriplastic product history"@en ;
@@ -3094,7 +3094,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000578
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000578
 :ClimOO_0000578 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/DescriptiveInformationContentEntity> ,
                                 [ rdf:type owl:Restriction ;
@@ -3108,7 +3108,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://www.w3id.org/sco#SCO_0000039> <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000579
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000579
 :ClimOO_0000579 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000578 ;
                 rdfs:label "long-term agriplastic product duration of application - LRC information"@en ;
@@ -3116,7 +3116,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000580
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000580
 :ClimOO_0000580 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000578 ;
                 rdfs:label "short-term agriplastic product duration of application - LRC infomation"@en ;
@@ -3124,7 +3124,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000581
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000581
 :ClimOO_0000581 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ,
                                 [ rdf:type owl:Restriction ;
@@ -3137,7 +3137,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000582
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000582
 :ClimOO_0000582 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ,
                                 [ rdf:type owl:Restriction ;
@@ -3149,7 +3149,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000583
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000583
 :ClimOO_0000583 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ,
                                 [ rdf:type owl:Restriction ;
@@ -3161,7 +3161,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000584
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000584
 :ClimOO_0000584 rdf:type owl:Class ;
                 owl:equivalentClass [ rdf:type owl:Class ;
                                       owl:unionOf ( :ClimOO_0000585
@@ -3174,7 +3174,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000585
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000585
 :ClimOO_0000585 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic object for harvest"@en ;
@@ -3182,7 +3182,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000586
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000586
 :ClimOO_0000586 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_idmLS2> ,
                                 :ClimOO_0000475 ;
@@ -3191,7 +3191,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000587
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000587
 :ClimOO_0000587 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic object for irrigation"@en ;
@@ -3199,7 +3199,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000588
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000588
 :ClimOO_0000588 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic object for crop covering and protection"@en ;
@@ -3207,7 +3207,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000589
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000589
 :ClimOO_0000589 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000475 ;
                 rdfs:label "agriplastic object for plant support"@en ;
@@ -3215,7 +3215,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000590
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000590
 :ClimOO_0000590 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
@@ -3226,7 +3226,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000591
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000591
 :ClimOO_0000591 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000097> ,
@@ -3237,7 +3237,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000592
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000592
 :ClimOO_0000592 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000252> ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ,
@@ -3248,7 +3248,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000593
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000593
 :ClimOO_0000593 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                 <http://purl.org/dc/terms/source> "https://doi.org/10.1016/j.indcrop.2023.117904" ;
@@ -3259,7 +3259,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000594
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000594
 :ClimOO_0000594 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_33582> ,
                                 [ rdf:type owl:Class ;
@@ -3285,7 +3285,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000595
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000595
 :ClimOO_0000595 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000369> ;
                 rdfs:comment "Future implementations may specify the plant baseness."@en ,
@@ -3295,7 +3295,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000596
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000596
 :ClimOO_0000596 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ;
                 rdfs:label "portion of synthetic polymer-based material containing grape seed granules"@en ;
@@ -3303,7 +3303,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000597
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000597
 :ClimOO_0000597 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
@@ -3312,7 +3312,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000598
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000598
 :ClimOO_0000598 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "viticulture"@en ;
@@ -3321,7 +3321,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000599
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000599
 :ClimOO_0000599 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000512 ;
                 rdfs:label "thinning"@en ;
@@ -3330,7 +3330,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000600
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000600
 :ClimOO_0000600 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
@@ -3344,7 +3344,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000601
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000601
 :ClimOO_0000601 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000030> ,
                                 [ rdf:type owl:Class ;
@@ -3372,7 +3372,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000602
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000602
 :ClimOO_0000602 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000601 ,
                                 [ rdf:type owl:Restriction ;
@@ -3384,7 +3384,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000603
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000603
 :ClimOO_0000603 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
@@ -3396,7 +3396,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000604
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000604
 :ClimOO_0000604 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
@@ -3408,7 +3408,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000605
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000605
 :ClimOO_0000605 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000600 ,
                                 [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254>
@@ -3424,7 +3424,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000606
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000606
 :ClimOO_0000606 rdf:type owl:Class ;
                 rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
                                 [ rdf:type owl:Restriction ;
@@ -3436,13 +3436,13 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000607
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000607
 :ClimOO_0000607 rdf:type owl:Class ;
                 rdfs:label "economic viability"@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-piccomela#ClimOO_0000608
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000608
 :ClimOO_0000608 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b> ,
                                 <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
