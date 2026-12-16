@@ -1,12 +1,12 @@
-@prefix : <https://www.w3id.org/climoo/climoo-plastico#> .
+@prefix : <https://w3id.org/climoo/climoo-plastico#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://www.w3id.org/climoo/climoo-plastico#> .
+@base <https://w3id.org/climoo/climoo-plastico#> .
 
-<https://www.w3id.org/climoo/climoo-plastico> rdf:type owl:Ontology ;
+<https://w3id.org/climoo/climoo-plastico> rdf:type owl:Ontology ;
                                                owl:versionIRI :plastico-v1.0.0 ;
                                                owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/plastico%20imports/bionik-imports.ttl> ,
                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/plastico%20imports/cco-imports.ttl> ,
@@ -29,7 +29,7 @@
                                                                "V1.0.0."@en ;
                                                <http://www.w3.org/2004/02/skos/core#note> """Repository: https://www.w3id.org/climoo/repo
 Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
-                                                                                          "The most recent version of this file is available on GitHub at the following link: https://www.w3id.org/climoo/climoo-plastico."@en .
+                                                                                          "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-plastico."@en .
 
 #################################################################
 #    Object Properties
@@ -298,7 +298,7 @@ https://w3id.org/pmd/co/PMD_0050039
 https://w3id.org/pmd/co/PMD_0050037"""@en .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000097
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000097
 :ClimOO_0000097 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000369 ,
                                 [ owl:intersectionOf ( :ClimOO_0000248
@@ -316,7 +316,7 @@ https://w3id.org/pmd/co/PMD_0050037"""@en .
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000098
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000098
 :ClimOO_0000098 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000363 ,
                                 [ owl:intersectionOf ( :ClimOO_0000143
@@ -332,7 +332,7 @@ https://w3id.org/pmd/co/PMD_0050037"""@en .
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000099
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000099
 :ClimOO_0000099 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000278
                                                            [ rdf:type owl:Restriction ;
@@ -353,7 +353,7 @@ https://w3id.org/pmd/co/PMD_0050037"""@en .
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000100
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000100
 :ClimOO_0000100 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000210 ;
                 rdfs:comment "Reference to specif feedstock and related production processes can be added, as needed."@en ;
@@ -362,7 +362,7 @@ https://w3id.org/pmd/co/PMD_0050037"""@en .
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000104
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000104
 :ClimOO_0000104 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ,
                                 [ rdf:type owl:Restriction ;
@@ -386,7 +386,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000107
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000107
 :ClimOO_0000107 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000364 ,
                                 [ owl:intersectionOf ( :ClimOO_0000247
@@ -403,7 +403,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000108
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000108
 :ClimOO_0000108 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000171 ,
                                 [ owl:intersectionOf ( :ClimOO_0000144
@@ -419,7 +419,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000109
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000109
 :ClimOO_0000109 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000242 ,
                                 [ rdf:type owl:Restriction ;
@@ -432,7 +432,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000111
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000111
 :ClimOO_0000111 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000278
                                                            [ rdf:type owl:Restriction ;
@@ -457,7 +457,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000112
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000112
 :ClimOO_0000112 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000113
                                                            [ rdf:type owl:Restriction ;
@@ -491,7 +491,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000113
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000113
 :ClimOO_0000113 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000207
                                                            [ rdf:type owl:Restriction ;
@@ -518,7 +518,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000114
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000114
 :ClimOO_0000114 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000245
                                                            [ rdf:type owl:Restriction ;
@@ -535,7 +535,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000115
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000115
 :ClimOO_0000115 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000104
                                                            [ rdf:type owl:Restriction ;
@@ -561,7 +561,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000116
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000116
 :ClimOO_0000116 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000108 ,
                                 [ rdf:type owl:Restriction ;
@@ -573,7 +573,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000117
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000117
 :ClimOO_0000117 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000205 ,
                                 :ClimOO_0000366 ;
@@ -585,7 +585,7 @@ Arp, R., Smith, B., & Spear, A. D. (2015). Building ontologies with Basic Formal
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000119
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000119
 :ClimOO_0000119 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000263
                                                            [ rdf:type owl:Restriction ;
@@ -612,7 +612,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000121
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000121
 :ClimOO_0000121 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ rdf:type owl:Restriction ;
@@ -628,7 +628,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000123
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000123
 :ClimOO_0000123 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ,
                                 [ rdf:type owl:Restriction ;
@@ -648,7 +648,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000124
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000124
 :ClimOO_0000124 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 rdfs:comment "References to processes realizing this disposition can be added as needed."@en ;
@@ -658,7 +658,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000125
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000125
 :ClimOO_0000125 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000242
                                                            [ rdf:type owl:Restriction ;
@@ -681,7 +681,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000126
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000126
 :ClimOO_0000126 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "durability"@en ;
@@ -691,7 +691,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000127
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000127
 :ClimOO_0000127 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ;
                 rdfs:label "film debris particle"@en ;
@@ -700,7 +700,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000128
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000128
 :ClimOO_0000128 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000273 ,
                                 [ rdf:type owl:Restriction ;
@@ -728,7 +728,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000129
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000129
 :ClimOO_0000129 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000242 ;
                 rdfs:comment "Specifications of this class can be added as needed."@en ;
@@ -737,7 +737,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000130
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000130
 :ClimOO_0000130 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ rdf:type owl:Restriction ;
@@ -753,7 +753,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000132
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000132
 :ClimOO_0000132 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ,
                                 [ rdf:type owl:Restriction ;
@@ -766,7 +766,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000133
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000133
 :ClimOO_0000133 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ;
                 rdfs:comment "This system of classification refers to that proposed by Hartmann et al. (2019)."@en ;
@@ -776,7 +776,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000134
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000134
 :ClimOO_0000134 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ;
                 rdfs:comment "This system of classification refers to that proposed by Hartmann et al. (2019)."@en ;
@@ -786,7 +786,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000135
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000135
 :ClimOO_0000135 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ;
                 rdfs:comment "This system of classification refers to that proposed by Hartmann et al. (2019)."@en ;
@@ -796,7 +796,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000136
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000136
 :ClimOO_0000136 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ;
                 rdfs:comment "This system of classification refers to that proposed by Hartmann et al. (2019)."@en ;
@@ -806,7 +806,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000137
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000137
 :ClimOO_0000137 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000266 ,
                                 [ rdf:type owl:Restriction ;
@@ -823,7 +823,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000138
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000138
 :ClimOO_0000138 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000237
                                                            [ rdf:type owl:Restriction ;
@@ -865,7 +865,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000139
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000139
 :ClimOO_0000139 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -888,7 +888,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000140
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000140
 :ClimOO_0000140 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000210 ;
                 rdfs:comment "References to slightly natural polymers can be added as needed."@en ,
@@ -898,7 +898,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000141
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000141
 :ClimOO_0000141 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_23367> ,
                                 [ rdf:type owl:Class ;
@@ -932,7 +932,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000142
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000142
 :ClimOO_0000142 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ;
                 rdfs:comment "This system of classification refers to that proposed by Hartmann et al. (2019)."@en ;
@@ -942,7 +942,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000143
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000143
 :ClimOO_0000143 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000374 ,
                                 [ owl:intersectionOf ( :ClimOO_0000153
@@ -958,7 +958,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000144
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000144
 :ClimOO_0000144 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000371 ,
                                 [ owl:intersectionOf ( :ClimOO_0000253
@@ -974,7 +974,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000145
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000145
 :ClimOO_0000145 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000372 ,
                                 [ owl:intersectionOf ( :ClimOO_0000144
@@ -991,7 +991,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000146
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000146
 :ClimOO_0000146 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000373 ,
                                 [ owl:intersectionOf ( :ClimOO_0000145
@@ -1007,7 +1007,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000147
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000147
 :ClimOO_0000147 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -1019,7 +1019,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000148
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000148
 :ClimOO_0000148 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -1031,7 +1031,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000149
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000149
 :ClimOO_0000149 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -1043,7 +1043,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000150
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000150
 :ClimOO_0000150 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000254 ,
                                 [ rdf:type owl:Restriction ;
@@ -1061,7 +1061,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000151
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000151
 :ClimOO_0000151 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000153 ,
                                 [ owl:intersectionOf ( :ClimOO_0000377
@@ -1077,7 +1077,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000152
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000152
 :ClimOO_0000152 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000376 ,
                                 [ owl:intersectionOf ( :ClimOO_0000153
@@ -1094,7 +1094,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000153
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000153
 :ClimOO_0000153 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000253
                                                            [ rdf:type owl:Restriction ;
@@ -1110,7 +1110,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000154
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000154
 :ClimOO_0000154 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -1122,7 +1122,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000155
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000155
 :ClimOO_0000155 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000375 ,
                                 [ owl:intersectionOf ( :ClimOO_0000153
@@ -1138,7 +1138,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000156
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000156
 :ClimOO_0000156 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000212
                                                            [ rdf:type owl:Restriction ;
@@ -1154,7 +1154,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000157
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000157
 :ClimOO_0000157 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000271
                                                            [ rdf:type owl:Restriction ;
@@ -1182,7 +1182,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000158
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000158
 :ClimOO_0000158 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -1205,7 +1205,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000159
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000159
 :ClimOO_0000159 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000119
                                                            [ rdf:type owl:Restriction ;
@@ -1246,7 +1246,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000160
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000160
 :ClimOO_0000160 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/BFO_0000027>
                                                            [ rdf:type owl:Restriction ;
@@ -1285,7 +1285,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000161
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000161
 :ClimOO_0000161 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000275
                                                            [ rdf:type owl:Restriction ;
@@ -1320,7 +1320,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000162
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000162
 :ClimOO_0000162 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000128 ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -1352,7 +1352,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000163
 :ClimOO_0000163 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000150
                                                            [ rdf:type owl:Class ;
@@ -1399,7 +1399,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000164
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000164
 :ClimOO_0000164 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/BFO_0000040>
                                                            [ rdf:type owl:Restriction ;
@@ -1432,7 +1432,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000165
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000165
 :ClimOO_0000165 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
                 rdfs:label "plastic debris sink role"@en ;
@@ -1440,7 +1440,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000166
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000166
 :ClimOO_0000166 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/BFO_0000040>
                                                            [ rdf:type owl:Restriction ;
@@ -1477,7 +1477,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000167
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000167
 :ClimOO_0000167 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
                 rdfs:label "plastic debris source role"@en ;
@@ -1485,7 +1485,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000168
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000168
 :ClimOO_0000168 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000269
                                                            [ rdf:type owl:Restriction ;
@@ -1515,7 +1515,7 @@ These classifications differentiate for the size range of micro-, macro-, and me
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000169
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000169
 :ClimOO_0000169 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000273 ,
                                 [ rdf:type owl:Restriction ;
@@ -1543,7 +1543,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000171
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000171
 :ClimOO_0000171 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( :ClimOO_0000253
                                                        [ rdf:type owl:Restriction ;
@@ -1569,7 +1569,7 @@ We envision implementing such definitions in accordance with regulation revision
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000172
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000172
 :ClimOO_0000172 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000226
                                                            [ rdf:type owl:Restriction ;
@@ -1586,7 +1586,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000173
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000173
 :ClimOO_0000173 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000292 ,
                                 [ owl:intersectionOf ( :ClimOO_0000292
@@ -1606,7 +1606,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000174
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000174
 :ClimOO_0000174 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ;
                 rdfs:label "plastic pellet debris particle"@en ;
@@ -1614,7 +1614,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000175
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000175
 :ClimOO_0000175 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000201
                                                            [ rdf:type owl:Restriction ;
@@ -1654,7 +1654,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000176
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000176
 :ClimOO_0000176 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000214
                                                            [ rdf:type owl:Restriction ;
@@ -1686,7 +1686,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000177
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000177
 :ClimOO_0000177 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ;
                 rdfs:label "plastic surface coating debris particle"@en ;
@@ -1694,7 +1694,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000178
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000178
 :ClimOO_0000178 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/COB_0000110>
                                                        [ rdf:type owl:Restriction ;
@@ -1732,7 +1732,7 @@ We envision implementing such definitions in accordance with regulation revision
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000180
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000180
 :ClimOO_0000180 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000269
                                                            [ rdf:type owl:Restriction ;
@@ -1758,7 +1758,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000181
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000181
 :ClimOO_0000181 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ;
                 rdfs:label "portion of polymer composite-based synthetic material"@en ;
@@ -1766,7 +1766,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000182
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000182
 :ClimOO_0000182 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0010033> ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -1804,7 +1804,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000183
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000183
 :ClimOO_0000183 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000226
                                                            [ rdf:type owl:Restriction ;
@@ -1828,7 +1828,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000184
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000184
 :ClimOO_0000184 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000226
                                                            [ rdf:type owl:Restriction ;
@@ -1852,7 +1852,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000185
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000185
 :ClimOO_0000185 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000226
                                                            [ rdf:type owl:Restriction ;
@@ -1876,7 +1876,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000186
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000186
 :ClimOO_0000186 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000226
                                                            [ rdf:type owl:Restriction ;
@@ -1900,7 +1900,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000188
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000188
 :ClimOO_0000188 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 rdfs:label "recyclability"@en ;
@@ -1920,7 +1920,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000191
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000191
 :ClimOO_0000191 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000367 ,
                                 [ owl:intersectionOf ( :ClimOO_0000248
@@ -1937,7 +1937,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000192
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000192
 :ClimOO_0000192 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000363 ,
                                 [ owl:intersectionOf ( :ClimOO_0000151
@@ -1953,7 +1953,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000193
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000193
 :ClimOO_0000193 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000278
                                                            [ rdf:type owl:Restriction ;
@@ -1974,7 +1974,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000194
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000194
 :ClimOO_0000194 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000210
                                                            [ rdf:type owl:Restriction ;
@@ -1990,7 +1990,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000197
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000197
 :ClimOO_0000197 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000368 ,
                                 [ owl:intersectionOf ( :ClimOO_0000248
@@ -2008,7 +2008,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000198
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000198
 :ClimOO_0000198 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000363 ,
                                 [ owl:intersectionOf ( :ClimOO_0000152
@@ -2024,7 +2024,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000199
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000199
 :ClimOO_0000199 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000278
                                                            [ rdf:type owl:Restriction ;
@@ -2049,7 +2049,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000200
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000200
 :ClimOO_0000200 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000210
                                                            [ rdf:type owl:Restriction ;
@@ -2064,7 +2064,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000201
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000201
 :ClimOO_0000201 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/COB_0000110>
                                                        [ rdf:type owl:Restriction ;
@@ -2119,7 +2119,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000202
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000202
 :ClimOO_0000202 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000265 ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -2179,7 +2179,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000203
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000203
 :ClimOO_0000203 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_23367> ,
                                 [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/CHEBI_23367>
@@ -2227,7 +2227,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000204
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000204
 :ClimOO_0000204 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000261 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "submicronplastic debris, submicronplastic litter"@en ;
@@ -2236,7 +2236,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000205
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000205
 :ClimOO_0000205 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000365 ,
                                 [ owl:intersectionOf ( :ClimOO_0000107
@@ -2259,7 +2259,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000207
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000207
 :ClimOO_0000207 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000168
                                                            [ rdf:type owl:Restriction ;
@@ -2283,7 +2283,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000208
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000208
 :ClimOO_0000208 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000128
                                                            [ rdf:type owl:Restriction ;
@@ -2308,7 +2308,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000210
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000210
 :ClimOO_0000210 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000242
                                                            [ rdf:type owl:Restriction ;
@@ -2326,7 +2326,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000211
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000211
 :ClimOO_0000211 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000246 ,
                                 [ owl:intersectionOf ( :ClimOO_0000246
@@ -2342,7 +2342,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000212
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000212
 :ClimOO_0000212 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_23367> ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -2382,7 +2382,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000213
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000213
 :ClimOO_0000213 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
                 <http://purl.org/dc/terms/source> "References to additive incorporation, such as chemical binding or juxtaposition, can be added as needed."@en ,
@@ -2397,7 +2397,7 @@ http://purl.obolibrary.org/obo/ENVO_02000200"""@en ,
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000214
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000214
 :ClimOO_0000214 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000265 ,
                                 [ rdf:type owl:Restriction ;
@@ -2433,7 +2433,7 @@ According to the current axiomatization and definition, this class may be a subc
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000215
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000215
 :ClimOO_0000215 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000210
                                                            [ rdf:type owl:Restriction ;
@@ -2450,7 +2450,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000216
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000216
 :ClimOO_0000216 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000211
                                                            [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -2481,7 +2481,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000217
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000217
 :ClimOO_0000217 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000242
                                                            [ rdf:type owl:Restriction ;
@@ -2504,7 +2504,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000218
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000218
 :ClimOO_0000218 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000242
                                                            [ rdf:type owl:Restriction ;
@@ -2527,7 +2527,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000219
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000219
 :ClimOO_0000219 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000220 ,
                                 [ rdf:type owl:Restriction ;
@@ -2540,7 +2540,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000220
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000220
 :ClimOO_0000220 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "TWP"@en ;
@@ -2549,7 +2549,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000221
 :ClimOO_0000221 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/COB_0000035> ,
                                 [ rdf:type owl:Restriction ;
@@ -2574,7 +2574,7 @@ According to the current axiomatization and definition, this class may be a subc
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000222
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000222
 :ClimOO_0000222 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000248 ,
                                 :ClimOO_0000370 ;
@@ -2587,7 +2587,7 @@ Arp, R., Smith, B., & Spear, A. D. (2015). Building ontologies with Basic Formal
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000223
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000223
 :ClimOO_0000223 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000363 ,
                                 [ owl:intersectionOf ( :ClimOO_0000155
@@ -2603,7 +2603,7 @@ Arp, R., Smith, B., & Spear, A. D. (2015). Building ontologies with Basic Formal
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000224
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000224
 :ClimOO_0000224 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "solubility in water"@en ;
@@ -2620,7 +2620,7 @@ Arp, R., Smith, B., & Spear, A. D. (2015). Building ontologies with Basic Formal
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000226
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000226
 :ClimOO_0000226 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000277
                                                            [ rdf:type owl:Restriction ;
@@ -2645,7 +2645,7 @@ Arp, R., Smith, B., & Spear, A. D. (2015). Building ontologies with Basic Formal
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000229
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000229
 :ClimOO_0000229 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.ontologyrepository.com/CommonCoreOntologies/Color> ;
                 rdfs:comment """For insights on definitions, see, for instance:
@@ -2656,7 +2656,7 @@ https://en.wikipedia.org/wiki/Transparency_and_translucency"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000230
 :ClimOO_0000230 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000231 ;
                 owl:disjointWith :ClimOO_0000232 ,
@@ -2670,7 +2670,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000231
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000231
 :ClimOO_0000231 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000163 ;
                 rdfs:comment "This class has only been created for grouping purposes. Do not use it directly."@en ,
@@ -2679,7 +2679,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000232
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000232
 :ClimOO_0000232 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000231 ;
                 owl:disjointWith :ClimOO_0000233 ,
@@ -2690,7 +2690,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000233
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000233
 :ClimOO_0000233 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000231 ;
                 owl:disjointWith :ClimOO_0000261 ;
@@ -2701,7 +2701,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000236
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000236
 :ClimOO_0000236 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000157
                                                            [ rdf:type owl:Restriction ;
@@ -2732,7 +2732,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000237
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000237
 :ClimOO_0000237 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000214
                                                            [ rdf:type owl:Restriction ;
@@ -2773,7 +2773,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000238
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000238
 :ClimOO_0000238 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/COB_0000035> ,
                                 [ rdf:type owl:Restriction ;
@@ -2791,7 +2791,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000241
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000241
 :ClimOO_0000241 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 rdfs:comment "Reference to corresponding motion processes can be added as needed."@en ;
@@ -2800,7 +2800,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000242
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000242
 :ClimOO_0000242 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_23367> ,
                                 [ rdf:type owl:Class ;
@@ -2835,7 +2835,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000243
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000243
 :ClimOO_0000243 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
                 rdfs:comment "A disposition that realizes in a process of combustion."@en ,
@@ -2846,7 +2846,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000244
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000244
 :ClimOO_0000244 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://www.semanticweb.org/bionik/portion_of_material>
                                                            [ rdf:type owl:Restriction ;
@@ -2863,7 +2863,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000245
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000245
 :ClimOO_0000245 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000244
                                                            [ rdf:type owl:Restriction ;
@@ -2892,7 +2892,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000246
 :ClimOO_0000246 rdf:type owl:Class ;
                 rdfs:subClassOf <http://www.semanticweb.org/bionik/portion_of_material> ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -2941,7 +2941,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000247
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000247
 :ClimOO_0000247 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000246
                                                            [ rdf:type owl:Class ;
@@ -2970,7 +2970,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000248
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000248
 :ClimOO_0000248 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ owl:intersectionOf ( :ClimOO_0000247
@@ -2988,7 +2988,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000249
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000249
 :ClimOO_0000249 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000247 ;
                 rdfs:label "portion of natural plastic material"@en ;
@@ -2997,7 +2997,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000250
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000250
 :ClimOO_0000250 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000246
                                                            [ rdf:type owl:Restriction ;
@@ -3013,7 +3013,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000251
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000251
 :ClimOO_0000251 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000246
                                                            [ rdf:type owl:Restriction ;
@@ -3032,7 +3032,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000252
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000252
 :ClimOO_0000252 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000246
                                                            [ rdf:type owl:Restriction ;
@@ -3049,7 +3049,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000253
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000253
 :ClimOO_0000253 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000254 ,
                                 [ rdf:type owl:Restriction ;
@@ -3067,7 +3067,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000254
 :ClimOO_0000254 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000030> ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -3131,7 +3131,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000255
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000255
 :ClimOO_0000255 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000153 ;
                 rdfs:label "plastic film"@en ;
@@ -3140,7 +3140,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000256
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000256
 :ClimOO_0000256 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000253
                                                            [ rdf:type owl:Restriction ;
@@ -3161,7 +3161,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000257
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000257
 :ClimOO_0000257 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000253 ,
                                 [ rdf:type owl:Restriction ;
@@ -3174,7 +3174,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000258
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000258
 :ClimOO_0000258 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000153 ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -3195,7 +3195,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000259
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000259
 :ClimOO_0000259 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000258 ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "pre-production plastic pellets"@en ;
@@ -3205,7 +3205,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000260
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000260
 :ClimOO_0000260 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000230 ;
                 rdfs:label "secondary microplastic particle"@en ;
@@ -3215,7 +3215,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000261
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000261
 :ClimOO_0000261 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000231 ;
                 rdfs:label "nanoplastic particle - Hartmann et al. (2019) classification"@en ;
@@ -3224,7 +3224,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000262
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000262
 :ClimOO_0000262 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000230 ;
                 rdfs:label "primary microplastic particle"@en ;
@@ -3234,7 +3234,7 @@ See, for instance, ISO/TR 21960:2020Plastics — Environmental aspects — State
                 <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000073 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000263
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000263
 :ClimOO_0000263 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/GO_0008150> ,
                                 [ rdf:type owl:Restriction ;
@@ -3260,7 +3260,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000264
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000264
 :ClimOO_0000264 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000180
                                                            [ rdf:type owl:Restriction ;
@@ -3285,7 +3285,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000265
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000265
 :ClimOO_0000265 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -3304,7 +3304,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000266
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000266
 :ClimOO_0000266 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
@@ -3339,7 +3339,7 @@ We envision implementing such definitions in accordance with regulation revision
                                                        :ClimOO_0000228 .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000267
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000267
 :ClimOO_0000267 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000246
                                                            [ rdf:type owl:Restriction ;
@@ -3357,7 +3357,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000268
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000268
 :ClimOO_0000268 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/BFO_0000015>
                                                            [ rdf:type owl:Restriction ;
@@ -3392,7 +3392,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000269
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000269
 :ClimOO_0000269 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -3415,7 +3415,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000270
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000270
 :ClimOO_0000270 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000207
                                                            [ rdf:type owl:Restriction ;
@@ -3445,7 +3445,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000271
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000271
 :ClimOO_0000271 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000139 ,
                                 [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/GO_0008150>
@@ -3474,7 +3474,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000272
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000272
 :ClimOO_0000272 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000236
                                                            [ rdf:type owl:Restriction ;
@@ -3512,7 +3512,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000273
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000273
 :ClimOO_0000273 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -3542,7 +3542,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000274
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000274
 :ClimOO_0000274 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000269
                                                            [ rdf:type owl:Restriction ;
@@ -3565,7 +3565,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000275
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000275
 :ClimOO_0000275 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000274
                                                            [ rdf:type owl:Restriction ;
@@ -3595,7 +3595,7 @@ We envision implementing such definitions in accordance with regulation revision
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000276
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000276
 :ClimOO_0000276 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/COB_0000110> ,
                                 [ rdf:type owl:Restriction ;
@@ -3623,7 +3623,7 @@ http://purl.obolibrary.org/obo/ENVO_06105125""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000277
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000277
 :ClimOO_0000277 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/COB_0000110>
                                                            [ rdf:type owl:Restriction ;
@@ -3656,7 +3656,7 @@ http://purl.obolibrary.org/obo/ENVO_06105125""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000278
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000278
 :ClimOO_0000278 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000276
                                                            [ rdf:type owl:Restriction ;
@@ -3672,7 +3672,7 @@ http://purl.obolibrary.org/obo/ENVO_06105125""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000279
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000279
 :ClimOO_0000279 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/COB_0000035> ,
                                 [ rdf:type owl:Restriction ;
@@ -3710,7 +3710,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000280
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000280
 :ClimOO_0000280 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000279 ,
                                 [ rdf:type owl:Restriction ;
@@ -3733,7 +3733,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000281
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000281
 :ClimOO_0000281 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000280 ,
                                 [ rdf:type owl:Restriction ;
@@ -3756,7 +3756,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000282
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000282
 :ClimOO_0000282 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000265 ,
                                 [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/COB_0000035>
@@ -3785,7 +3785,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000283
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000283
 :ClimOO_0000283 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( :ClimOO_0000282
                                                        [ rdf:type owl:Restriction ;
@@ -3804,7 +3804,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000284
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000284
 :ClimOO_0000284 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000265 ,
                                 [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/COB_0000035>
@@ -3833,7 +3833,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000285
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000285
 :ClimOO_0000285 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000284 ,
                                 [ rdf:type owl:Restriction ;
@@ -3849,7 +3849,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000286
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000286
 :ClimOO_0000286 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000285 ,
                                 [ rdf:type owl:Restriction ;
@@ -3865,7 +3865,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000290
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000290
 :ClimOO_0000290 rdf:type owl:Class ;
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000182
                                                            [ rdf:type owl:Restriction ;
@@ -3881,7 +3881,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000291
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000291
 :ClimOO_0000291 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000285 ,
                                 [ rdf:type owl:Restriction ;
@@ -3893,7 +3893,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000292
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000292
 :ClimOO_0000292 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000221 ,
                                 [ rdf:type owl:Restriction ;
@@ -3908,7 +3908,7 @@ See, for instance, https://www.iso.org/standard/77957.html"""@en ,
                 <http://www.w3.org/2004/02/skos/core#definition> "A planned process that involves some piece of synthetic polymer-based material employed for some purpose."@en .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000293
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000293
 :ClimOO_0000293 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 :ClimOO_0000252 ;
@@ -3920,7 +3920,7 @@ We plan to deprecate this class and reuse the PMDco class as soon as this latter
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000294
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000294
 :ClimOO_0000294 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000295 ,
                                 [ rdf:type owl:Restriction ;
@@ -3932,7 +3932,7 @@ We plan to deprecate this class and reuse the PMDco class as soon as this latter
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000295
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000295
 :ClimOO_0000295 rdf:type owl:Class ;
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ,
                                 [ rdf:type owl:Restriction ;
@@ -3957,7 +3957,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000296
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000296
 :ClimOO_0000296 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000295 ,
                                 [ rdf:type owl:Restriction ;
@@ -3969,7 +3969,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Provisional> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000363
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000363
 :ClimOO_0000363 rdf:type owl:Class ;
                 rdfs:subClassOf [ owl:intersectionOf ( :ClimOO_0000171
                                                        [ rdf:type owl:Restriction ;
@@ -3988,7 +3988,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000364
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000364
 :ClimOO_0000364 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000246 ,
                                 [ rdf:type owl:Restriction ;
@@ -4000,7 +4000,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000365
 :ClimOO_0000365 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000364 ,
                                 [ owl:intersectionOf ( :ClimOO_0000211
@@ -4020,7 +4020,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000366
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000366
 :ClimOO_0000366 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000616> ,
                                 :ClimOO_0000365 ;
@@ -4029,7 +4029,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000367
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000367
 :ClimOO_0000367 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ rdf:type owl:Restriction ;
@@ -4041,7 +4041,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000368
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000368
 :ClimOO_0000368 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ rdf:type owl:Restriction ;
@@ -4054,7 +4054,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000369
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000369
 :ClimOO_0000369 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ,
                                 [ rdf:type owl:Restriction ;
@@ -4066,7 +4066,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000370
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000370
 :ClimOO_0000370 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000211 ;
                 rdfs:label "portion of vergin polymer-based material"@en ;
@@ -4074,7 +4074,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000371
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000371
 :ClimOO_0000371 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000254 ,
                                 [ rdf:type owl:Restriction ;
@@ -4086,7 +4086,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000372
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000372
 :ClimOO_0000372 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000371 ,
                                 [ rdf:type owl:Restriction ;
@@ -4098,7 +4098,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000373
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000373
 :ClimOO_0000373 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000372 ,
                                 [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000615>
@@ -4114,7 +4114,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000374
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000374
 :ClimOO_0000374 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -4126,7 +4126,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000375
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000375
 :ClimOO_0000375 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ;
                 owl:disjointWith :ClimOO_0000376 ;
@@ -4135,7 +4135,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000376
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000376
 :ClimOO_0000376 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -4147,7 +4147,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000377
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000377
 :ClimOO_0000377 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000150 ,
                                 [ rdf:type owl:Restriction ;
@@ -4159,7 +4159,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000378
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000378
 :ClimOO_0000378 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000108 ,
                                 [ owl:intersectionOf ( :ClimOO_0000145
@@ -4176,7 +4176,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000379
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000379
 :ClimOO_0000379 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000116 ,
                                 [ owl:intersectionOf ( :ClimOO_0000146
@@ -4197,7 +4197,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
 #    Individuals
 #################################################################
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000072
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000072
 :ClimOO_0000072 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the perspectives of ClimOO project participants according to which this ontology has been built."@en ;
@@ -4212,7 +4212,7 @@ http://purl.obolibrary.org/obo/ENVO_06105126""" ;
                                                        "https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609" .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000073
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000073
 :ClimOO_0000073 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the framework view proposed by Hartmann et al. (2019)."@en ;
@@ -4230,7 +4230,7 @@ ISO 4484-1:2023Textiles and textile products — Microplastics from textile sour
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000074
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000074
 :ClimOO_0000074 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the framework view proposed by Rochman et al. (2019)."@en ;
@@ -4245,7 +4245,7 @@ ISO 4484-1:2023Textiles and textile products — Microplastics from textile sour
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000075
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000075
 :ClimOO_0000075 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the framework view proposed by the 2019 GESAMP report."@en ;
@@ -4260,7 +4260,7 @@ ISO 4484-1:2023Textiles and textile products — Microplastics from textile sour
  ] .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000131
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000131
 :ClimOO_0000131 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> """This owl:NamedIndividual tracks the framework view endby EnvO.
@@ -4268,7 +4268,7 @@ https://github.com/EnvironmentOntology/envo/releases/tag/v2025-02-05"""@en ;
                 rdfs:label "EnvO perspective on microplastics"@en .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000228
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000228
 :ClimOO_0000228 rdf:type owl:NamedIndividual ,
                          <https://www.w3id.org/sco#SCO_0000016> ;
                 <http://purl.org/dc/terms/description> "This owl:NamedIndividual aims to track current view endorsed by the Europeen Union."@en ;
