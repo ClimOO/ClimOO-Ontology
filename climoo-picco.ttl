@@ -10,8 +10,8 @@
                                             owl:versionIRI :picco-v1.0.0 ;
                                             owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/picco%20imports/pato-imports.ttl> ,
                                                         <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/picco%20imports/pco-ncbitaxon-imports.ttl> ,
-                                                        <https://www.w3id.org/climoo/climoo-plastico#plastico-v1.0.0> ,
-                                                        <https://www.w3id.org/climoo/climoo-sdc2#sdc2-v1.0.0> ;
+                                                        <https://w3id.org/climoo/climoo-plastico#plastico-v1.0.0> ,
+                                                        <https://w3id.org/climoo/climoo-sdc2#sdc2-v1.0.0> ;
                                             <http://purl.org/dc/terms/contributor> "Giorgio A. Ubbiali" ,
                                                                                    "Ludger Jansen" ;
                                             <http://purl.org/dc/terms/creator> "Giorgio A. Ubbiali" ;
@@ -20,8 +20,8 @@
                                             <http://purl.org/dc/terms/title> "ClimOO Ontology - PICCO module"@en ;
                                             owl:versionInfo "2026-07-16"@en ,
                                                             "V1.0.0."@en ;
-                                            <http://www.w3.org/2004/02/skos/core#note> """Repository: https://www.w3id.org/climoo/repo
-Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
+                                            <http://www.w3.org/2004/02/skos/core#note> """Repository: https://w3id.org/climoo/repo
+Documentation webpage: https://w3id.org/climoo/docs"""@en ,
                                                                                        "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-picco."@en .
 
 #################################################################
@@ -75,10 +75,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000611
 <https://w3id.org/climoo/climoo-picco#ClimOO_0000611> rdf:type owl:Class ;
-                                                      rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ,
+                                                      rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ,
                                                                       [ rdf:type owl:Restriction ;
                                                                         owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                                                        owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                                                        owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                                       ] ;
                                                       rdfs:label "soil CO2 emission process"@en ;
                                                       <http://www.w3.org/2004/02/skos/core#definition> "An emission process of carbon oxide that occurs from the soil."@en .
@@ -149,7 +149,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000403>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000403>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002234> ;
@@ -180,7 +180,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/PATO_0000973>
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                                             owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                                             owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                            ]
                                                          ) ;
                                       rdf:type owl:Class
@@ -195,7 +195,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000421
 :ClimOO_0000421 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Plant_Physical_Process> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Plant_Physical_Process> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_01000944>
@@ -208,10 +208,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000422
 :ClimOO_0000422 rdf:type owl:Class ;
                 rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020115> ,
-                                [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000160>
+                                [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000160>
                                                        [ rdf:type owl:Restriction ;
                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
-                                                         owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                                         owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                                        ]
                                                      ) ;
                                   rdf:type owl:Class
@@ -224,10 +224,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000423
 :ClimOO_0000423 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:label "plastic debris-driven GHG emission process"@en ;
                 <http://www.w3.org/2004/02/skos/core#comment> "Intermediate subclasses specific to types of GHG emissions but not focused on soil can be added as needed."@en ;
@@ -237,21 +237,21 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000424
 :ClimOO_0000424 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000265> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000265> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#atmosphere>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#atmosphere>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom [ owl:intersectionOf ( [ rdf:type owl:Class ;
-                                                                              owl:unionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230>
-                                                                                            <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000261>
+                                                                              owl:unionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000230>
+                                                                                            <https://w3id.org/climoo/climoo-plastico#ClimOO_0000261>
                                                                                           )
                                                                             ]
                                                                             [ rdf:type owl:Restriction ;
                                                                               owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                              owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#atmosphere>
+                                                                              owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#atmosphere>
                                                                             ]
                                                                           ) ;
                                                        rdf:type owl:Class
@@ -260,8 +260,8 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
                                   owl:someValuesFrom [ rdf:type owl:Class ;
-                                                       owl:unionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230>
-                                                                     <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000261>
+                                                       owl:unionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000230>
+                                                                     <https://w3id.org/climoo/climoo-plastico#ClimOO_0000261>
                                                                    )
                                                      ]
                                 ] ;
@@ -277,7 +277,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf :ClimOO_0000426 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:comment "Reference to microorganism colonization and biofilm formation phases can be added as needed."@en ,
                              "We currently designed this class as generic, remaining silent on whether the plastic debris is inside the portion of soil or just above it. Specific subclasses can be added as needed."@en ;
@@ -291,7 +291,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf :ClimOO_0000427 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:label "biofilm formation process on plastic debris"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biofilm formation process that occurs on plastic debris."@en ;
@@ -322,10 +322,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000428
 :ClimOO_0000428 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:label "soil CH4 emission process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission process of methane that occurs from the soil."@en ;
@@ -334,10 +334,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000429
 :ClimOO_0000429 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000167> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:label "soil N2O emission process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission process of nitrous oxide that occurs from the soil."@en ;
@@ -386,18 +386,18 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000435
 :ClimOO_0000435 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000265> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000265> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#Gas>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#Gas>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#atmosphere>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#atmosphere>
                                 ] ;
                 rdfs:label "soil aeration"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A process that leads to the exchange of gases, primarily CO2 and O2, between a portion of soil and a portion of the atmosphere nearby."@en ;
@@ -419,7 +419,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000436
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                                             owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                                             owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                            ]
                                                          ) ;
                                       rdf:type owl:Class
@@ -432,10 +432,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000438
 :ClimOO_0000438 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Biodiversity> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Biodiversity> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
@@ -452,7 +452,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
@@ -477,11 +477,11 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:comment "This class and the related subclasses are provisional. As soon as a solid representation of causation is available, we envision implementing this model. Subclasses for specific types of alterations can be added as needed."@en ;
                 rdfs:label "plastic debris-driven alteration process of soil properties"@en ;
@@ -513,7 +513,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                   owl:someValuesFrom [ owl:intersectionOf ( :ClimOO_0000434
                                                                             [ rdf:type owl:Restriction ;
                                                                               owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                                                              owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                                                              owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                                             ]
                                                                           ) ;
                                                        rdf:type owl:Class
@@ -577,10 +577,10 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf :ClimOO_0000440 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000415>
+                                  owl:someValuesFrom [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000415>
                                                                             [ rdf:type owl:Restriction ;
                                                                               owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                                                              owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                                                              owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                                                             ]
                                                                           ) ;
                                                        rdf:type owl:Class
@@ -593,14 +593,14 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000448
 :ClimOO_0000448 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000247>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000247>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002427> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000168>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000168>
                                 ] ;
                 rdfs:label "release process of GHG emissions from plastic degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission process of greenhouse gases that occurs during some plastic degradation processes. The spatio-temporal region occupied by the first process is part of that occupied by the second."@en ;
@@ -609,7 +609,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000449
 :ClimOO_0000449 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ;
                 rdfs:label "release process of CO2 gas emissions from plastic degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission process of CO2 that occurs during some plastic degradation processes. The spatio-temporal region occupied by the first process is part of that occupied by the second."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -618,7 +618,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000450
 :ClimOO_0000450 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000448 ,
-                                <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ;
+                                <https://w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ;
                 rdfs:label "release process of non-CO2 gas emissions from plastic degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission of non-CO2 greenhouse gas that occurs during some plastic degradation processes. The spatio-temporal region occupied by the first process is part of that occupied by the second."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -626,18 +626,18 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000451
 :ClimOO_0000451 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
-                                [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas>
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ,
+                                [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas>
                                                        [ rdf:type owl:Restriction ;
                                                          owl:onProperty <http://purl.obolibrary.org/obo/RO_0002427> ;
-                                                         owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000161>
+                                                         owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000161>
                                                        ]
                                                      ) ;
                                   rdf:type owl:Class
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:label "release process of GHG emissions from plastic debris degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission of greenhouse gas process that occurs during the degradation process of a plastic debris."@en ;
@@ -647,7 +647,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000452
 :ClimOO_0000452 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000451 ,
-                                <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ;
+                                <https://w3id.org/climoo/climoo-sdc2#Emission_of_CO2> ;
                 rdfs:label "release process of CO2 gas emissions from plastic debris degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission of CO2 that occurs during the degradation process of a plastic debris."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -656,7 +656,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
 ###  https://w3id.org/climoo/climoo-picco#ClimOO_0000453
 :ClimOO_0000453 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000451 ,
-                                <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ;
+                                <https://w3id.org/climoo/climoo-sdc2#Emission_of_Non-CO2_Greenhouse_Gas> ;
                 rdfs:comment "Subclasses specific to types of GHG emissions can be added as needed."@en ;
                 rdfs:label "release process of non-CO2 gas emissions from plastic debris degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission of non-CO2 greenhouse gas that occurs during the degradation process of plastic debris."@en ;
@@ -668,7 +668,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf :ClimOO_0000451 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ;
                 rdfs:label "release process of GHG emissions from soil plastic debris degradation process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "release process of GHG emission from a degradation process of plastic debris that is in or on a portion of soil."@en ;
@@ -731,7 +731,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:comment "This terminology is usually employed with respect to animals. We created subclasses accordingly."@en ;
                 rdfs:label "plastic debris ingestion process"@en ;
@@ -794,7 +794,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000080> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401>
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
@@ -832,7 +832,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 rdfs:subClassOf :ClimOO_0000465 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002559> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 rdfs:comment "Additional classes and axioms are needed to finalize the model of plastic-debris toxicity, such as classes for tracking toxicity processes and axioms for debris agency."@en ;
                 rdfs:label "plastic debris-induced ecotoxicity"@en ;
@@ -854,7 +854,7 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163>
                                 ] ;
                 <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "plastic debris-driven asphyxiation process"@en ;
                 rdfs:comment "The definition can be revised if a more detailed characterization is needed. Subclasses can be added to capture specific details. See: 10.1111/j.1556-4029.2010.01459.x and 10.1177/0300985816643370."@en ;
@@ -889,13 +889,13 @@ http://purl.obolibrary.org/obo/NCBITaxon_1"""@en .
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
 
-###  https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000165
-<https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000165> rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000327> .
+###  https://w3id.org/climoo/climoo-plastico#ClimOO_0000165
+<https://w3id.org/climoo/climoo-plastico#ClimOO_0000165> rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000327> .
 
 [ rdf:type owl:Axiom ;
-   owl:annotatedSource <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000165> ;
+   owl:annotatedSource <https://w3id.org/climoo/climoo-plastico#ClimOO_0000165> ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000327> ;
+   owl:annotatedTarget <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000327> ;
    rdfs:comment "We include this axiom to map the classes, implementing architecture module alignment and hierarchy consistency."@en
  ] .
 
