@@ -16,7 +16,7 @@
                                                             <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/pato-imports.ttl> ,
                                                             <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/sumso-imports.ttl> ,
                                                             <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/transformon-imports.ttl> ,
-                                                            <https://www.w3id.org/climoo/climoo-picco#picco-v1.0.0> ;
+                                                            <https://w3id.org/climoo/climoo-picco#picco-v1.0.0> ;
                                                 <http://purl.org/dc/terms/contributor> "Ludger Jansen; Giorgio A. Ubbiali" ;
                                                 <http://purl.org/dc/terms/creator> "Giorgio A. Ubbiali" ;
                                                 <http://purl.org/dc/terms/description> "ClimOO Ontology is a reference ontology, modeling plastics, (micro-)plastic pollution, climate change, and their interrelation, with a primary focus on agricultural systems. The ClimOO Ontology is structured in a suite of nested ontological modules. The PICCOmela module applies the Plastics Interconnecting with Climate Change Ontology (PICCO) module to agriculture systems, especially to apple production. The main use case of reference is the local agricultural production of apple in South Tyrol (Italy)."@en ;
@@ -24,8 +24,8 @@
                                                 <http://purl.org/dc/terms/title> "ClimOO Ontology - PICCOmela module"@en ;
                                                 owl:versionInfo "2026-07-16"@en ,
                                                                 "V1.0.0."@en ;
-                                                <http://www.w3.org/2004/02/skos/core#note> """Repository: https://www.w3id.org/climoo/repo
-Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
+                                                <http://www.w3.org/2004/02/skos/core#note> """Repository: https://w3id.org/climoo/repo
+Documentation webpage: https://w3id.org/climoo/docs"""@en ,
                                                                                            "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-piccomela."@en .
 
 #################################################################
@@ -309,7 +309,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000617
 <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000617> rdf:type owl:Class ;
                                                           rdfs:subClassOf :ClimOO_0000475 ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000374> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000374> ;
                                                           rdfs:label "bio-based agriplastic object"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A synthetic agriplastic object that is primarily made of bio-based material polymer-based material."@en ;
                                                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -465,7 +465,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
                                                                                 rdf:type owl:Class
                                                                               ] ;
                                                           rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b> ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                                                           rdfs:label "plant fiber in apple orchard"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#comment> "We only specified the general “fiber” class for apple orchards. User can add correspoding subclasses needed."@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A plant fiber part of an apple orchard."@en ;
@@ -483,7 +483,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
                                                                                 rdf:type owl:Class
                                                                               ] ;
                                                           rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_6FT7zk> ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                                                           rdfs:label "portion of wool in apple orchard"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A portion of wool that is part of an apple orchard."@en ;
                                                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -500,7 +500,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
                                                                                 rdf:type owl:Class
                                                                               ] ;
                                                           rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_kxgJAL> ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                                                           rdfs:label "portion of wood in apple orchard"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A portion of wood that is part of an apple orchard."@en ;
                                                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -517,7 +517,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
                                                                                 rdf:type owl:Class
                                                                               ] ;
                                                           rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC> ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                                                           rdfs:label "portion of paper in apple orchard"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A portion of paper that is part of an apple orchard."@en .
 
@@ -533,7 +533,7 @@ We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment
                                                                                 rdf:type owl:Class
                                                                               ] ;
                                                           rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_X9d8JM> ,
-                                                                          <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000244> ;
+                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000244> ;
                                                           rdfs:label "portion of metal in apple orchard"@en ;
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A portion of metal that is part of an apple orchard."@en ;
                                                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -700,7 +700,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000032> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000111> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000311>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000311>
                                 ] ;
                 rdfs:label "agricultural system spatial region"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A complex system spatial region of an agricultural system."@en ;
@@ -825,7 +825,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                 rdfs:subClassOf <https://www.w3id.org/sco#SCO_0000023> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000118> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000315>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000315>
                                 ] ;
                 owl:disjointWith :ClimOO_0000052 ;
                 rdfs:label "agricultural system history"@en ;
@@ -946,7 +946,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000118> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000319>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000319>
                                 ] ;
                 rdfs:label "agricultural system development"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> " The complex system development of an agricultural system."@en ;
@@ -1010,7 +1010,7 @@ https://i-adopt.github.io/ontology/index.html#/Entity"""@en
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000096
 :ClimOO_0000096 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
                                   owl:someValuesFrom :ClimOO_0000364
@@ -1084,7 +1084,7 @@ The agricultural system class may be considered a potential subclass of the SuMS
 
 _:genid267 rdf:type owl:Restriction ;
             owl:onProperty :ClimOO_0000366 ;
-            owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000298> .
+            owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000298> .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ClimOO_0000364 ;
@@ -1976,7 +1976,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000432
 :ClimOO_0000432 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Plant_Physical_Process> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Plant_Physical_Process> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
                                   owl:someValuesFrom :ClimOO_0000515
@@ -1989,7 +1989,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000468
 :ClimOO_0000468 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000201> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000201> ;
                 rdfs:label "agriplastic recycling process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A recycling process of synthetic polymer molecules that applies to some recyclable polymer molecules constituting a portion of synthetic polymer-based material composing some agriplastic waste."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -1998,7 +1998,7 @@ _:genid267 rdf:type owl:Restriction ;
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000469
 :ClimOO_0000469 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000096 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000371> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000371> ;
                 rdfs:label "biodegradable agriplastic object"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An agriplastic object that is primarily made of biodegradable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2033,7 +2033,7 @@ _:genid267 rdf:type owl:Restriction ;
 :ClimOO_0000473 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000470 ,
                                 :ClimOO_0000474 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000373> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000373> ;
                 rdfs:label "compostable synthetic agriplastic object"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biodegradable synthetic agriplastic object that is primarily made of compostable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2043,7 +2043,7 @@ _:genid267 rdf:type owl:Restriction ;
 :ClimOO_0000474 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000469 ,
                                 :ClimOO_0000475 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000372> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000372> ;
                 rdfs:label "biodegradable synthetic agriplastic object"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A synthetic agriplastic object that is primarily made of biodegradable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2059,7 +2059,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000476
 :ClimOO_0000476 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
                 rdfs:comment "We currently exclude usages different for those for agriculture. An agriplastic object can be used in an agricultural system for purposes different from those." ;
                 rdfs:label "agriplastic usage process in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A completely executed planned process that involves some agriplastic object employed for some agricultural purpose."@en ;
@@ -2068,7 +2068,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000477
 :ClimOO_0000477 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000284> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000284> ;
                 rdfs:label "planned agriplastic transportation process in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A planned transportation process that has, as the main participant, an agriplastic object in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2076,7 +2076,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000478
 :ClimOO_0000478 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000279> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000279> ;
                 rdfs:label "agriplastic disposal process"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A planned process that applies to agriplastic objects deemed to be waste, resulting in its removal and demise."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2084,7 +2084,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000479
 :ClimOO_0000479 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000266> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000266> ;
                 rdfs:label "plastic pollution in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic pollution process that affects an agricultural system. Pollution can occur both inside the system and originate from outside."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2093,7 +2093,7 @@ _:genid267 rdf:type owl:Restriction ;
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000480
 :ClimOO_0000480 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000511 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000230> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000230> ;
                 rdfs:label "micro-agriplastic debris particle"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris particle in an agricultural system that is a microplastic."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2101,7 +2101,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000481
 :ClimOO_0000481 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000180> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000180> ;
                 rdfs:label "agriplastic biodegradation"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A polymer biodegradation process that applies to some biodegradable polymer molecules constituting some portion of biodegradable polymer-based material that composes some agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2109,7 +2109,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000482
 :ClimOO_0000482 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000269> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000269> ;
                 rdfs:label "agriplastic degradation"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A polymer degradation process applying to polymer molecules constituting some portion of polymer-based material that composes some agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2117,7 +2117,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000483
 :ClimOO_0000483 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000273> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000273> ;
                 rdfs:label "agriplastic fragmentation"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A fragmentation process of a piece of polymer-based material that leads to breaking down agriplastic objects into pieces of a smaller size."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2141,7 +2141,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000486
 :ClimOO_0000486 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000271> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000271> ;
                 rdfs:label "agriplastic biomineralization"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A polymer biomineralization process that applies to some biodegradable polymer molecules constituting some portions of biodegradable polymer-based material composing some agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2157,7 +2157,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000488
 :ClimOO_0000488 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000412> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000412> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
                                   owl:someValuesFrom :ClimOO_0000364
@@ -2188,7 +2188,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000490
 :ClimOO_0000490 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
                                   owl:someValuesFrom :ClimOO_0000364
@@ -2208,7 +2208,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000491
 :ClimOO_0000491 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000401> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000401> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
                                   owl:someValuesFrom :ClimOO_0000364
@@ -2225,7 +2225,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000492
 :ClimOO_0000492 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
                 rdfs:label "biofilm formation process on agricultural soil plastic debris"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biofilm formation process on soil plastic debris that occurs on plastic debris in soil in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2233,7 +2233,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000493
 :ClimOO_0000493 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000441> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000441> ;
                 rdfs:label "plastic debris-driven alteration process of agricultural soil microbe metabolism"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris-driven alteration process of soil microbe metabolism that occurs in an agricultural soil."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2241,7 +2241,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000494
 :ClimOO_0000494 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000460> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000460> ;
                 rdfs:label "animal inhalation of agriplastic debris aerosol in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An animal inhalation of plastic debris aerosol that has, as the main participant, some agriplastic debris particles and occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2249,7 +2249,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000495
 :ClimOO_0000495 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000461> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000461> ;
                 rdfs:label "human inhalation of agriplastic debris aerosol in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A human inhalation of plastic debris aerosol that has, as the main participant, some agriplastic debris particles and occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2257,7 +2257,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000496
 :ClimOO_0000496 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000459> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000459> ;
                 rdfs:label "animal ingestion of agriplastic debris in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An animal ingestion of plastic debris that has, as the main participant, some agriplastic debris particles and occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2265,7 +2265,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000497
 :ClimOO_0000497 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000462> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000462> ;
                 rdfs:label "human ingestion of agriplastic debris in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A human ingestion of plastic debris that has, as the main participant, some agriplastic debris particles and occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2273,7 +2273,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000498
 :ClimOO_0000498 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Emission_of_Greenhouse_Gas> ;
                 rdfs:label "release process of GHG emission in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An emission of greenhouse gas that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2281,7 +2281,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000499
 :ClimOO_0000499 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000448> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000448> ;
                 rdfs:label "release process of GHG emissions from plastic degradation in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A release process of GHG emissions from plastic degradation process that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2289,7 +2289,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000500
 :ClimOO_0000500 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000449> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000449> ;
                 rdfs:label "release process of CO2 emissions from plastic degradation in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A release process of CO2 gas emissions from plastic degradation process that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2297,7 +2297,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000501
 :ClimOO_0000501 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000450> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000450> ;
                 rdfs:label "release process of non-CO2 emissions from plastic degradation in agriculture"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A release process of non-CO2 gas emissions from plastic degradation process that occurs in an agricultural system."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2305,7 +2305,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000502
 :ClimOO_0000502 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000451> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000451> ;
                 rdfs:label "release process of GHG emissions from agriplastic debris degradation"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A release process of GHG emissions from plastic debris degradation process that applies to agriplastic debris."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2377,7 +2377,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000511
 :ClimOO_0000511 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000163> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000163> ;
                 rdfs:label "agriplastic debris particle"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris particle that is or derives from an agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2583,7 +2583,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000524
 :ClimOO_0000524 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#Plant_Growth> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#Plant_Growth> ;
                 rdfs:comment "From an agricultural point of view, this phase corresponds to the first 3 years when farmers wait to harvest the apple tree."@en ;
                 rdfs:label "apple tree growth process in orchard"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A growth process of an apple tree in an orchard."@en ;
@@ -2714,7 +2714,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000539
 :ClimOO_0000539 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000221> ;
                 rdfs:label "usage process of agriplastics"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A usage process of some piece of synthetic polymer-based material that has, as the main participant, an agriplastic object."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2778,7 +2778,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000547
 :ClimOO_0000547 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000440> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000440> ;
                 rdfs:comment "e.g pH, porosity, soil bulk, soil structure, soil enzyme activity, soil water, microbial population, composition, and diversity."@en ;
                 rdfs:label "agriplastic debris-driven alteration process of agricultural soil properties in apple orchard"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plastic debris-driven alteration process of soil properties that occurs in an agricultural soil of an apple orchard caused by some agriplastic debris particles."@en ;
@@ -2787,7 +2787,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000548
 :ClimOO_0000548 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000425> ;
                 rdfs:label "biofilm formation process on agridebris particle in agricultural soils"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biofilm formation process on soil plastic debris that occurs on agriplastic debris in agricultural soil."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2795,7 +2795,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000549
 :ClimOO_0000549 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000202> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000202> ;
                 rdfs:label "release process of agriplastic debris-carried pollutants in orchards"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A release process of plastic debris-carried pollutants into the environment that occurs in an orchard. Debris and pollutant molecules can already be in the orchard or originate from outside."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2803,7 +2803,7 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000550
 :ClimOO_0000550 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-picco#ClimOO_0000421> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-picco#ClimOO_0000421> ;
                 rdfs:comment "Microplastic particles can derive from agriplastics or other plastic sources."@en ;
                 rdfs:label "apple tree uptake process of microplastic debris in orchards"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A plant uptake process of microplastics that occurs in an orchard, and microplastic particles enter an apple tree."@en ;
@@ -3028,7 +3028,7 @@ _:genid267 rdf:type owl:Restriction ;
                 rdfs:subClassOf :ClimOO_0000475 ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/RO_0002353> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000277>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-plastico#ClimOO_0000277>
                                 ] ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "product, agriplastics"@en ;
                 rdfs:comment "The model needs implementations concerning product roles. See for instance  https://w3id.org/sumso#SuMSO_0000053"@en ;
@@ -3218,7 +3218,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000590
 :ClimOO_0000590 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
                 rdfs:label "portion of Terralix® material"@en ;
                 rdfs:seeAlso "https://agroplast.it/en/products/bio-tube-made-of-terralix-for-vine-tying-333; https://www.pefc.org/" ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of synthetic polymer-based material that is biodegradable, bio-based, and primarily constituted by polyphenols, lignin, and wood fibres derived from forest waste from sustainably managed forests (PEFC), including tree bark. TERRALIX® is produced by SABIOMATERIALS."@en ;
@@ -3229,8 +3229,8 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000591
 :ClimOO_0000591 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000097> ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000117> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000097> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000117> ;
                 rdfs:label "portion of Mater-Bi material"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of synthetic plastic material that is composed of compostable and bio-based polymers, primarily derived from starches and vegetable oils. Mater-Bi identifies a family of compostable and bio-based polymeric materials developed by Novamont."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "https://materbi.com/en/" ;
@@ -3239,9 +3239,9 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000592
 :ClimOO_0000592 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000252> ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000369> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000252> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000365> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000369> ;
                 <http://purl.org/dc/terms/source> "https://www.specialchem.com/plastics/supplier/trinseo/apinat; https://daire.it/prodotti/apinat/; https://www.trinseo.com/solutions/bio-based-bio-attributed-and-bio-degradable-plastics/apinat-bio-biodegradable-tpc-compounds" ;
                 rdfs:label "portion of Apinat® material"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of thermoplastic polymer-based material that is composed of biodegradable, renewable (variable proportion of total material composition), and bio-based polymers, primarily distinguished in rigid (35–78 Shore D) and soft (55–90 Shore A) based on the degree of material hardness. Apinat® identifies a family of biodegradable, renewable, and bio-based materials developed by Trinseo."@en ;
@@ -3250,7 +3250,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000593
 :ClimOO_0000593 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                 <http://purl.org/dc/terms/source> "https://doi.org/10.1016/j.indcrop.2023.117904" ;
                 rdfs:comment "Implementations will improve the axiomatization of this class with respect to constituent polymer molecules."@en ;
                 rdfs:label "portion of cellulose"@en ;
@@ -3287,7 +3287,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000595
 :ClimOO_0000595 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000369> ;
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000369> ;
                 rdfs:comment "Future implementations may specify the plant baseness."@en ,
                              "We currently allow coverage for materials derived from plant residues and plant portions. Implementations may distinguish cases."@en ;
                 rdfs:label "portion of plant-based polymeric material"@en ;
@@ -3306,7 +3306,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000597
 :ClimOO_0000597 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000595 ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000365> ;
                 rdfs:label "portion of synthetic biodegradable polymer-based and grape seed or pomace residue-derived material"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A portion of biodegradable bio-based polymeric material that is primarily constituted by grape seed and/or grape pomace residues derived from winery by-products, combined with biodegradable bio-based polymers from renewable feedstocks."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -3332,7 +3332,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000600
 :ClimOO_0000600 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
                                   owl:someValuesFrom <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b>
@@ -3386,7 +3386,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000603
 :ClimOO_0000603 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
                                   owl:someValuesFrom <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC>
@@ -3398,7 +3398,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000604
 :ClimOO_0000604 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000254> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
                                   owl:someValuesFrom :ClimOO_0000593
@@ -3411,7 +3411,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000605
 :ClimOO_0000605 rdf:type owl:Class ;
                 rdfs:subClassOf :ClimOO_0000600 ,
-                                [ owl:intersectionOf ( <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000254>
+                                [ owl:intersectionOf ( <https://w3id.org/climoo/climoo-plastico#ClimOO_0000254>
                                                        [ rdf:type owl:Restriction ;
                                                          owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000110> ;
                                                          owl:someValuesFrom :ClimOO_0000608
@@ -3426,10 +3426,10 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000606
 :ClimOO_0000606 rdf:type owl:Class ;
-                rdfs:subClassOf <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
+                rdfs:subClassOf <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000400> ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                  owl:someValuesFrom <https://www.w3id.org/climoo/climoo-sdc2#ClimOO_0000400>
+                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000400>
                                 ] ;
                 rdfs:label "upper soil layer"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A layer that is the uppermost part of a soil layer."@en ;
@@ -3445,18 +3445,18 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000608
 :ClimOO_0000608 rdf:type owl:Class ;
                 rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b> ,
-                                <https://www.w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
                 <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "cotton"@en ;
                 rdfs:label "cotton fiber"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A fiber obtained from plants of the genus Gossypium."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://www.eionet.europa.eu/gemet/concept/1827" .
 
 
-###  https://www.w3id.org/climoo/climoo-sdc2#Plant_Growth
-<https://www.w3id.org/climoo/climoo-sdc2#Plant_Growth> rdfs:subClassOf :ClimOO_0000523 .
+###  https://w3id.org/climoo/climoo-sdc2#Plant_Growth
+<https://w3id.org/climoo/climoo-sdc2#Plant_Growth> rdfs:subClassOf :ClimOO_0000523 .
 
 [ rdf:type owl:Axiom ;
-   owl:annotatedSource <https://www.w3id.org/climoo/climoo-sdc2#Plant_Growth> ;
+   owl:annotatedSource <https://w3id.org/climoo/climoo-sdc2#Plant_Growth> ;
    owl:annotatedProperty rdfs:subClassOf ;
    owl:annotatedTarget :ClimOO_0000523 ;
    rdfs:comment "We introduce this axiom to align the representations between the ClimOO modules. Model implementations may include repositioning the upper-level class more upstream within the ClimOO architecture, e.g. ClimOO-SDC2, to ensure satisfactory class axiomatization and reuse across modules."@en

@@ -27,8 +27,8 @@
                                                <http://purl.org/dc/terms/title> "ClimOO Ontology - PlasticO module"@en ;
                                                owl:versionInfo "2026-05-18"@en ,
                                                                "V1.0.0."@en ;
-                                               <http://www.w3.org/2004/02/skos/core#note> """Repository: https://www.w3id.org/climoo/repo
-Documentation webpage: https://www.w3id.org/climoo/docs"""@en ,
+                                               <http://www.w3.org/2004/02/skos/core#note> """Repository: https://w3id.org/climoo/repo
+Documentation webpage: https://w3id.org/climoo/docs"""@en ,
                                                                                           "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-plastico."@en .
 
 #################################################################
@@ -2114,7 +2114,7 @@ Vert, M., Doi, Y., Hellwich, K.-H., Hess, M., Hodge, P., Kubisa, P., Rinaudo, M.
                                 ] ;
                 rdfs:comment "Reference to specific types of recycling processes, such as chemical recycling and mechanical recycling, can be added as needed."@en ;
                 rdfs:label "recycling process of synthetic polymer molecules"@en ;
-                rdfs:seeAlso "https://www.w3id.org/climoo#ClimOO_0000279"@en ;
+                rdfs:seeAlso "https://w3id.org/climoo/climoo-plastico#ClimOO_0000279"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A material processing that leads to the recovery of recyclable polymer molecules from waste pieces of synthetic polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
